@@ -1,0 +1,3060 @@
+1
+00:00:00,240 --> 00:00:04,240
+I'm slightly worried I keep touching my phone and that you're gonna get phone noise.
+
+2
+00:00:04,240 --> 00:00:04,720
+Sorry.
+
+3
+00:00:04,720 --> 00:00:05,760
+Do magic John
+
+4
+00:00:17,560 --> 00:00:25,000
+Hello everyone and welcome to the very 173rd episode of Octothorpe
+
+5
+00:00:25,140 --> 00:00:35,460
+A podcast for science fiction and science fiction fandom, which is discovering that it has a formerly conjoined twin lurking in its very skull.
+
+6
+00:00:35,460 --> 00:00:38,180
+on the nineteenth of november twenty twenty six.
+
+7
+00:00:38,180 --> 00:00:39,379
+I'm John Coxson.
+
+8
+00:00:39,379 --> 00:00:41,620
+I'm Alison Scott and I'm Liz Matty.
+
+9
+00:00:41,780 --> 00:00:50,180
+We would like to start by saying that Alison, unfortunately for unavoidable reasons, is in a cave, by which we mean the Palace Hotel Buxton.
+
+10
+00:00:50,000 --> 00:00:51,200
+It's quite a nice cave.
+
+11
+00:00:51,200 --> 00:00:53,600
+Yeah, I've seen your hotel room and it is very plush.
+
+12
+00:00:53,600 --> 00:01:02,560
+Yeah, we we upgraded to an executive double and I don't know what you think should be an executive double, but we think it should have powerpoints by the bed.
+
+13
+00:01:01,800 --> 00:01:05,720
+As always with the Palace Hotel, it has powerpoints by the bed, but they're round pinned.
+
+14
+00:01:05,720 --> 00:01:08,600
+Does anyone remember round pinned powerpoints?
+
+15
+00:01:09,720 --> 00:01:11,479
+I only know about them because my
+
+16
+00:01:11,760 --> 00:01:17,680
+Parents' house ha has a couple, but I've not seen a round one for years other than that.
+
+17
+00:01:17,680 --> 00:01:24,560
+Yeah, well my grandparents house had all of the sockets converted from rampin when I was about four, so you know.
+
+18
+00:01:24,560 --> 00:01:25,119
+Yeah.
+
+19
+00:01:25,119 --> 00:01:26,479
+Brilliant.
+
+20
+00:01:25,960 --> 00:01:31,960
+See I just have adapters that, you know, convert any plug socket into any plug socket basically.
+
+21
+00:01:31,960 --> 00:01:35,000
+They're probably and they're probably not allowed to buy those in the UK.
+
+22
+00:01:35,000 --> 00:01:40,760
+I don't know if you they'll work with old English rampin sockets, readers writing.
+
+23
+00:01:40,180 --> 00:01:45,299
+I guess that would be a solution that I could ta take a take a rampin adapter to note.
+
+24
+00:01:45,299 --> 00:01:49,460
+But any anyway, I'm not going to need to because there has been an announcement which is that
+
+25
+00:01:49,380 --> 00:01:58,100
+Novicon is on the move and because they cannot book this hotel for this time next year, it is booked it is there is a block booking for the whole time.
+
+26
+00:01:58,100 --> 00:01:59,780
+Nobody knows quite why
+
+27
+00:01:59,480 --> 00:02:06,120
+and the hotel aren't saying that they have booked the hotel in Nottingham, which was the parking, but I don't think it is.
+
+28
+00:02:06,120 --> 00:02:08,040
+It went to being a mature.
+
+29
+00:02:07,760 --> 00:02:09,360
+I don't know if it is still a McCure.
+
+30
+00:02:09,360 --> 00:02:17,280
+We've spent the COVID years being a COVID court and is now a hotel again and is apparently very nice and we are going back there next year
+
+31
+00:02:16,900 --> 00:02:23,780
+And then for the year after they have provisionally booked both this hotel and the one in Nottingham, so they are hedging their bets.
+
+32
+00:02:23,780 --> 00:02:24,739
+That is fair
+
+33
+00:02:24,840 --> 00:02:30,440
+Wikipedia does seem to say that that that hotel is still a Mercure, but i I might be wrong.
+
+34
+00:02:30,440 --> 00:02:33,240
+We'll find out when we join NervaCon for next year.
+
+35
+00:02:33,240 --> 00:02:34,920
+Does that mean that they are moving?
+
+36
+00:02:34,920 --> 00:02:39,160
+Are they moving solely because the hotel isn't available or are they moving because
+
+37
+00:02:39,700 --> 00:02:41,300
+No one likes Buxton.
+
+38
+00:02:41,540 --> 00:02:43,060
+No, everyone likes Buxton.
+
+39
+00:02:43,060 --> 00:02:45,700
+The former, it's because the sotar is not available.
+
+40
+00:02:45,700 --> 00:02:49,060
+Buxton remains popular with the Novicon crowd, but obviously
+
+41
+00:02:49,060 --> 00:02:51,220
+It is the people who choose to come to Buxton.
+
+42
+00:02:51,220 --> 00:02:52,260
+That are in Buxton.
+
+43
+00:02:52,260 --> 00:02:53,939
+That are in Buxton.
+
+44
+00:02:55,459 --> 00:02:58,900
+People who are like, uh, I don't want to go to Buxton, won't be here
+
+45
+00:02:58,760 --> 00:03:06,040
+Yeah, so do you think it could be good if they shake it up a bit and go somewhere else in case there are a bunch of people who are like, Oh thank God you're not in Buxton this year?
+
+46
+00:03:06,040 --> 00:03:07,480
+Well, I mean I know of two.
+
+47
+00:03:07,480 --> 00:03:08,680
+Who's the second?
+
+48
+00:03:08,680 --> 00:03:10,440
+His panaya presumably
+
+49
+00:03:10,360 --> 00:03:17,239
+I think Hispania is less less annoyed by Buxton than me, although I'm don't want to speak for her necessarily.
+
+50
+00:03:17,239 --> 00:03:22,760
+Yeah, so I I really like I really like Buxton because I like the restaurants and bars and I like the fact that there are
+
+51
+00:03:22,840 --> 00:03:25,800
+twenty-two tri charity shops within a short walk of the hotel.
+
+52
+00:03:25,800 --> 00:03:27,160
+I bought a couple of board games.
+
+53
+00:03:27,480 --> 00:03:31,720
+But also its plug sockets are straight out of nineteen sixty-five.
+
+54
+00:03:31,460 --> 00:03:35,220
+Only the ones by the beds, the ones in the rest of the room completely fine.
+
+55
+00:03:35,220 --> 00:03:40,020
+You can definitely plug your phone in somewhere that's not by your bedside or your CPAP machine.
+
+56
+00:03:40,020 --> 00:03:40,740
+Hmm.
+
+57
+00:03:40,840 --> 00:03:54,440
+So I think that you can buy I think you can buy converters for old for old British plugs, but but you wanna either buy a type D or a type M
+
+58
+00:03:54,560 --> 00:04:03,760
+Because it turns out the BS546, which as we all know, is the round pin plug standard, the 5A plug is a type D
+
+59
+00:04:04,120 --> 00:04:06,680
+And the 15A plug is a type M.
+
+60
+00:04:06,680 --> 00:04:11,400
+And type D is still used in Namibia, India, Nepal and Bhutan.
+
+61
+00:04:11,400 --> 00:04:14,520
+And then the type M is used in South Africa.
+
+62
+00:04:14,080 --> 00:04:16,799
+So if you can buy an Indian or South Africa converter.
+
+63
+00:04:16,799 --> 00:04:24,080
+I suspect it's going to be the type D because the point about these is that they only used for lights, so they're a short they're a five there'll be a five amp circuit.
+
+64
+00:04:24,080 --> 00:04:28,480
+And that's why they don't want to change it, because they don't want to have to convert their entire
+
+65
+00:04:28,520 --> 00:04:31,560
+main to be modern standard.
+
+66
+00:04:31,560 --> 00:04:39,400
+But that's fine for the plugging in of I don't know about CPAP machines, it's fine for the plugging in of telephones, which is what most of us want it for.
+
+67
+00:04:39,400 --> 00:04:40,040
+Yeah
+
+68
+00:04:39,979 --> 00:04:44,060
+I mean if you use a CPAP you probably need to be taking an extension cable with you tediously.
+
+69
+00:04:44,220 --> 00:04:47,580
+I mean if you're taking a CPAP machine you've already got quite a lot of extra luggage, right?
+
+70
+00:04:47,580 --> 00:04:53,100
+So I suppose it's not probably not too much more effort, he said confidently
+
+71
+00:04:53,160 --> 00:04:54,680
+Um Chris, right in.
+
+72
+00:04:54,680 --> 00:05:04,200
+Yeah, about as much as a laptop and a microphone, which is how much um I'm not I did not bring to um Novicon because the really exciting thing about Novicon this year is that there are
+
+73
+00:05:04,420 --> 00:05:09,860
+four new issues of Gen Zines on paper at this convention.
+
+74
+00:05:09,860 --> 00:05:12,100
+Um so including my
+
+75
+00:05:12,440 --> 00:05:14,680
+My fanzine Plocked of Forty Two.
+
+76
+00:05:14,680 --> 00:05:15,560
+Mm-mm.
+
+77
+00:05:15,560 --> 00:05:21,480
+When you say your fanzine Plocked Forty Two, is it just Yeah, well there's six of us.
+
+78
+00:05:21,000 --> 00:05:22,200
+Oh and that's what I mean.
+
+79
+00:05:22,200 --> 00:05:25,640
+Like is it is it you have got the whole b gang back together?
+
+80
+00:05:25,640 --> 00:05:27,960
+Uh we have six of the gang back together.
+
+81
+00:05:27,960 --> 00:05:29,320
+Yeah, so the plot uh
+
+82
+00:05:29,740 --> 00:05:34,860
+collective because we have stopped calling ourselves a Capal, which is quite difficult because we have a lot of history there.
+
+83
+00:05:34,860 --> 00:05:43,740
+Haven't done a fanzine for fifteen years, and the six of us who were in Port Marion and decided that what we wanted to do on our holiday was write a fanzine are myself and
+
+84
+00:05:44,080 --> 00:05:49,440
+Steve Davis, Julia de Chesare, Stephen Kane, Mike Scott and Sue Mason.
+
+85
+00:05:49,440 --> 00:05:53,120
+And we have a lovely cover of the Six of Us on a
+
+86
+00:05:53,580 --> 00:05:56,300
+Penny Farth and Bicycle for Port Marion.
+
+87
+00:05:56,300 --> 00:05:57,020
+And it's great.
+
+88
+00:05:57,020 --> 00:05:58,700
+And I'm really glad to have done a fanzine.
+
+89
+00:05:58,700 --> 00:05:59,260
+It's amazing.
+
+90
+00:05:59,580 --> 00:06:00,700
+It feels a little bit rusty.
+
+91
+00:06:00,700 --> 00:06:02,380
+And the other fanzines here are
+
+92
+00:06:02,560 --> 00:06:04,080
+Um the new banana wings.
+
+93
+00:06:04,080 --> 00:06:16,080
+Um Mark and Claire are not here, but they have they have sent a delegation with their fanzine and um the new head from um Doug Bell and Christina Lake and a new fanzine called the Drop
+
+94
+00:06:16,440 --> 00:06:20,200
+from Dave Hodson, Doug Bell and Tommy Ferguson.
+
+95
+00:06:20,200 --> 00:06:20,920
+Interesting.
+
+96
+00:06:20,920 --> 00:06:21,800
+They sound good.
+
+97
+00:06:21,800 --> 00:06:24,280
+So fancy introduction is go
+
+98
+00:06:24,400 --> 00:06:27,600
+Yeah, what you're what you're saying is fanzine fandom is back in a big way.
+
+99
+00:06:27,600 --> 00:06:30,240
+Fanzine fanzine fandom is back in a big way.
+
+100
+00:06:30,240 --> 00:06:32,720
+Crucially, are any of the people who've done fanzines
+
+101
+00:06:33,220 --> 00:06:39,940
+new fanzine fans or are you just older fanzine fans who've now got enough spare time to make a fanzine again?
+
+102
+00:06:39,940 --> 00:06:44,020
+I I think it is fair to say that the fact that all of us are
+
+103
+00:06:44,340 --> 00:06:49,220
+reaching retirement age and have a little bit more time for not not Tommy Ferguson.
+
+104
+00:06:49,220 --> 00:06:51,380
+I mean Tommy's still doing a very high power job.
+
+105
+00:06:51,380 --> 00:06:52,500
+No, Tommy's busy
+
+106
+00:06:52,360 --> 00:06:56,360
+Ub, but um Tommy is still working, but I believe he's coming up on retirement.
+
+107
+00:06:56,360 --> 00:06:59,240
+Yeah, um so su Sue still works.
+
+108
+00:06:59,240 --> 00:07:02,760
+Um I still theoretically work, though in practice I do not work.
+
+109
+00:07:02,100 --> 00:07:08,420
+I would like to say to uh Doug and Christina and Dave and Tommy that um please send me fanzines.
+
+110
+00:07:08,420 --> 00:07:10,980
+Uh my address is available by email.
+
+111
+00:07:10,980 --> 00:07:14,260
+Or you could just send me uh an electronic one.
+
+112
+00:07:13,940 --> 00:07:15,540
+Um but I would like fanzines.
+
+113
+00:07:15,540 --> 00:07:22,100
+I I think all of these except for banana wings probably will be available in the normal places online in due course.
+
+114
+00:07:22,100 --> 00:07:26,180
+I've already got banana wings because Claire and Mark sent it to me.
+
+115
+00:07:26,180 --> 00:07:28,580
+Thank you very much to Claire and Mark.
+
+116
+00:07:27,860 --> 00:07:29,940
+Okay, so two follow-ups from me.
+
+117
+00:07:29,940 --> 00:07:32,260
+One is where's my banana wings?
+
+118
+00:07:32,260 --> 00:07:36,580
+Uh possibly I just need to turn my Kindle on and push the deliver things button.
+
+119
+00:07:36,580 --> 00:07:40,100
+But two, when you say you can get them all from the usual places
+
+120
+00:07:39,979 --> 00:07:41,820
+Where are the usual places now?
+
+121
+00:07:41,820 --> 00:07:43,740
+Are they still the same usual places?
+
+122
+00:07:43,740 --> 00:07:45,979
+And also, can you explain what a genzine is?
+
+123
+00:07:45,979 --> 00:07:47,979
+'Cause I meant to ask you to do that and I forgot.
+
+124
+00:07:47,979 --> 00:07:48,699
+Mmm.
+
+125
+00:07:48,699 --> 00:07:51,419
+But there will definitely be some people listening who need it.
+
+126
+00:07:51,419 --> 00:07:53,740
+Maybe you should also explain what a fanzine is
+
+127
+00:07:53,840 --> 00:08:02,720
+Actually, the definitions of genzine and perzine are a little bit fluid, but a perzine is short for personal zine and is just kind of
+
+128
+00:08:03,039 --> 00:08:12,319
+the whitterings of one person or sometimes two or three people, which is why the the things are a little bit fluid, um, poured onto paper and a gen zene is a kind of
+
+129
+00:08:12,699 --> 00:08:13,580
+bigger production.
+
+130
+00:08:13,580 --> 00:08:21,900
+I mean Plotcher is not a big production, but uh you know, a thing with considered articles and maybe contributions from people who are not members of the
+
+131
+00:08:22,160 --> 00:08:31,040
+collective which you do in fact have in this case and um and letters and whatever whatnot so I tried seen as a more a bigger thing
+
+132
+00:08:30,879 --> 00:08:39,519
+But I said some per sees are enormous and some Gen Z are tiny and there's definitely overlap in the middle, so people argue all of the time.
+
+133
+00:08:39,080 --> 00:08:40,520
+Blockchain definitely has some outside.
+
+134
+00:08:40,520 --> 00:08:44,360
+We have outside contributors this time in the form of some letter writing.
+
+135
+00:08:44,600 --> 00:08:49,720
+Some people who wrote us letters for 15 years ago probably did not ever expect them to be published.
+
+136
+00:08:49,360 --> 00:08:54,480
+And Sandra Bond has put a segment of her TAF report in Afalzin.
+
+137
+00:08:54,480 --> 00:08:58,480
+And having read it, it's the segment that follows immediately on from
+
+138
+00:08:58,640 --> 00:09:07,440
+the segment that she read out on Octhorpe some time ago and you can read it in Plotra and then immediately follow on with the segment in head
+
+139
+00:09:08,540 --> 00:09:11,500
+The usual locations are efanzines.
+
+140
+00:09:11,500 --> 00:09:16,140
+com, which is where most fanzines get stuck when they're new fanzines, right?
+
+141
+00:09:16,140 --> 00:09:19,740
+And then Plocta, which is cu can be found at Plocta.
+
+142
+00:09:19,740 --> 00:09:20,060
+com
+
+143
+00:09:20,000 --> 00:09:32,240
+That's P L O K T A and the acronym is Press Lots of Keys to Abort, which is a programming joke from the 80s that we thought was quite funny in 1996.
+
+144
+00:09:31,940 --> 00:09:37,860
+So I am I do not say this because I want to ruin the rest of your Sunday with debugging, but Plocta.
+
+145
+00:09:37,860 --> 00:09:41,620
+com does not work and I was like, oh, they must have let that lapse.
+
+146
+00:09:41,100 --> 00:09:43,579
+Oh no, but it sorry, no no no no no.
+
+147
+00:09:43,740 --> 00:09:50,060
+It got taken down for PHP and Mike hasn't put it back yet, but it'll be back by Thursday because I'm gonna kick him.
+
+148
+00:09:50,060 --> 00:09:51,019
+Alright.
+
+149
+00:09:50,480 --> 00:09:57,920
+Plocter and banana wings were two of the very first fanzines I received at my first convention.
+
+150
+00:09:57,920 --> 00:10:00,480
+Yeah, that's because your first convention was
+
+151
+00:10:00,660 --> 00:10:01,460
+Partly a plot.
+
+152
+00:10:01,780 --> 00:10:02,180
+com.
+
+153
+00:10:02,180 --> 00:10:04,020
+Yes, indeed.
+
+154
+00:10:04,020 --> 00:10:07,220
+So I think Plot is probably going to do another fanzine.
+
+155
+00:10:07,380 --> 00:10:11,460
+Well we don't I don't want to guarantee that, but I think we thought it was quite good fun and we'd like to do it again.
+
+156
+00:10:11,460 --> 00:10:14,100
+And by that I mean going on holiday together.
+
+157
+00:10:14,100 --> 00:10:15,380
+Yep.
+
+158
+00:10:14,600 --> 00:10:16,920
+So so this might become an annual affair.
+
+159
+00:10:16,920 --> 00:10:23,079
+And yes, so so we used to run conventions, but I don't think I don't think it is very likely that we will run more conventions.
+
+160
+00:10:23,060 --> 00:10:27,060
+I mean obviously this is nice that there is a new plotter after fifteen years.
+
+161
+00:10:27,060 --> 00:10:36,100
+Is it possible that you're now just gonna be like, oh well we need to ra new fanzine, so clearly we must all go on holiday together to Port Marion?
+
+162
+00:10:35,200 --> 00:10:37,920
+That is the exact literally what we're supposed to do.
+
+163
+00:10:37,920 --> 00:10:40,160
+Um so we are planning to go on holiday together again.
+
+164
+00:10:40,160 --> 00:10:43,680
+Well, whatever excuse you need to go on a nice holiday with your friends, that's fine.
+
+165
+00:10:44,000 --> 00:10:46,080
+Which as you know, Bob, is not much
+
+166
+00:10:47,360 --> 00:10:49,120
+Yeah, well that would sound very good.
+
+167
+00:10:52,320 --> 00:10:57,440
+The programme is online this year, which has shocked everybody, but we quite like it.
+
+168
+00:10:57,440 --> 00:10:59,440
+And there was only one item that was
+
+169
+00:10:59,459 --> 00:11:05,220
+that I was involved in that was at a different time in the programme book and and on the online programme.
+
+170
+00:11:05,220 --> 00:11:09,140
+So we ran it at both times, which was the TWP meetup.
+
+171
+00:11:09,120 --> 00:11:17,680
+TWP being the women's appa and we had a lot because it was on the programme, it's never normally on the programme, but Esther's been very organised with the programme this year.
+
+172
+00:11:17,680 --> 00:11:21,680
+So because it was on the programme, we had bunches of women at it, which was lovely
+
+173
+00:11:21,640 --> 00:11:23,480
+And about 15 of us.
+
+174
+00:11:23,480 --> 00:11:30,520
+Um and we also had wine because the immediate previous programme item was John Dowd's Wake.
+
+175
+00:11:30,560 --> 00:11:38,880
+um at which there was a considerable quality of wine because John's widow, Framdowd, had had a bit of a
+
+176
+00:11:39,880 --> 00:11:49,160
+um run-in with Lloyd's Bank that resulted in Lloyd's Bank paying her a c considerable amount of compensation which paid for the wake, so uh everyone did a
+
+177
+00:11:49,339 --> 00:11:55,339
+raised a glass to John and also raised a glass to Lloyd's bank and uh continuing administrative incompetence.
+
+178
+00:11:55,339 --> 00:11:55,899
+Brilliant.
+
+179
+00:11:55,899 --> 00:11:58,860
+Was there also um tea served by the pint?
+
+180
+00:11:58,860 --> 00:12:01,019
+That's my favourite memory of John.
+
+181
+00:12:00,740 --> 00:12:02,500
+Um there was not.
+
+182
+00:12:02,500 --> 00:12:03,140
+There was not.
+
+183
+00:12:03,140 --> 00:12:05,380
+Yes, John liked a very big mug of tea.
+
+184
+00:12:05,380 --> 00:12:13,620
+And he ha and and he had his own mug, which he took to hotels and demanded be filled with tea, because otherwise they would not give him enough tea.
+
+185
+00:12:12,800 --> 00:12:14,640
+It wa uh I mean it was very nice.
+
+186
+00:12:14,640 --> 00:12:16,880
+There were a lot of people there and we had a nice time.
+
+187
+00:12:16,880 --> 00:12:24,480
+It was slightly un because the thing about Novicon is that many of the programme items at Novicon consist of putting people in a room and feeding them alcohol.
+
+188
+00:12:24,959 --> 00:12:33,120
+For some reason I it's it has a gin tasting and a beer tasting and normally at least a couple of book launches, all of which have alcohol served at them.
+
+189
+00:12:33,120 --> 00:12:38,399
+Which is I mean obviously if you if you don't like alcohol, there will be soft drink alternatives, but the majority of um
+
+190
+00:12:38,480 --> 00:12:42,800
+Novicon attendees do like being fed free alcohol, so it kind of works quite well.
+
+191
+00:12:42,800 --> 00:12:48,560
+I have been on a program item which did not have free alcohol, which was a panel game run by Esther.
+
+192
+00:12:48,520 --> 00:12:57,160
+where we had to re hear descriptions of various dystopias and then discuss whether they would be better with the addition of
+
+193
+00:12:57,440 --> 00:13:05,200
+um Dwayne the Rock Johnson or a variety of other um additions to improve the to improve the quality of the dystopia
+
+194
+00:13:05,360 --> 00:13:08,640
+We decided that Metropolis would not have been improved with pajamas.
+
+195
+00:13:08,640 --> 00:13:13,440
+Why okay, why are you specifically adding Dwayne the Rock Johnson to things?
+
+196
+00:13:13,440 --> 00:13:16,400
+Uh the the game is called Rock Paper Schlicht
+
+197
+00:13:16,920 --> 00:13:26,600
+And the original one says has ro rock or um leaving it as it is, which is the paper, or schnick is adding wolverine to it
+
+198
+00:13:26,440 --> 00:13:27,000
+Mm.
+
+199
+00:13:27,000 --> 00:13:32,920
+But the although Duane the Rock Johnson appeared in every scenario, um, the other two changed around a lot.
+
+200
+00:13:32,920 --> 00:13:35,640
+So we had would this scenario be included in
+
+201
+00:13:36,120 --> 00:13:40,920
+improved by the addition of pyjamas or the police or um you know or slippers.
+
+202
+00:13:40,920 --> 00:13:42,279
+So up yes.
+
+203
+00:13:42,279 --> 00:13:46,120
+We had quite a large and appreciative audience and it was seemed quite good fun.
+
+204
+00:13:46,120 --> 00:13:46,680
+And I
+
+205
+00:13:46,759 --> 00:13:55,319
+I liked it because my in my sense of what science fiction conventions are like, there are a lot of kind of light hearted there's a lot of light hearted nonsense of that kind.
+
+206
+00:13:55,319 --> 00:14:01,560
+And I think that we don't have quite as much of it as on programmes as we used to, so I quite enjoyed being on.
+
+207
+00:14:00,839 --> 00:14:06,600
+on that and I am on a serious panel about climate fiction later today.
+
+208
+00:14:06,600 --> 00:14:12,680
+And the very first question on the list is so what really why why did you want to be on this programme item particularly?
+
+209
+00:14:12,680 --> 00:14:14,759
+And my answer to that is because Esther
+
+210
+00:14:15,040 --> 00:14:20,560
+pushed dragged my hand up my back so far until I said yes.
+
+211
+00:14:20,560 --> 00:14:21,839
+And then I did.
+
+212
+00:14:22,240 --> 00:14:23,680
+Because apparently
+
+213
+00:14:23,839 --> 00:14:28,399
+Apparently it's quite difficult to programme an overcome because when you write to people who say, Would you like to be on the programme?
+
+214
+00:14:28,399 --> 00:14:33,199
+they say, I was just thinking of drinking in all the bars and restaurants of Buxton all the time and didn't
+
+215
+00:14:33,259 --> 00:14:36,060
+wasn't particularly thinking of being on the program.
+
+216
+00:14:36,380 --> 00:14:42,940
+So but I I feel that programs are important for a science fiction convention, so I wanted to be um part of the program.
+
+217
+00:14:42,940 --> 00:14:45,019
+So so two things are simultaneously true.
+
+218
+00:14:45,019 --> 00:14:46,060
+One is that
+
+219
+00:14:46,160 --> 00:14:54,320
+If I was thinking, hmm, who is a noted reader and thinker about climate fiction, you're probably not in the top
+
+220
+00:14:54,720 --> 00:14:55,600
+Five.
+
+221
+00:14:55,600 --> 00:15:04,080
+And two, but you are also becoming like the programme person's worst nightmare, which is you're the person who shows up on the programme item and doesn't say, I don't know I'm on this item.
+
+222
+00:15:04,080 --> 00:15:07,360
+They say, I'm on this item because Esther made me be on this item
+
+223
+00:15:07,140 --> 00:15:10,020
+But that probably works out better at NovaCon than many cons.
+
+224
+00:15:10,020 --> 00:15:10,820
+Yeah, yeah.
+
+225
+00:15:10,820 --> 00:15:15,780
+I know exactly why I'm on this item and it's because of coercion.
+
+226
+00:15:16,740 --> 00:15:24,500
+Yes, and it's bec I I would not have said this if it was at least if I was at East Color and I was a what a world collar, I would not have said that
+
+227
+00:15:24,360 --> 00:15:27,720
+And I have checked with Esther, it's all right for me to say that.
+
+228
+00:15:27,720 --> 00:15:29,080
+So Yes.
+
+229
+00:15:29,080 --> 00:15:33,320
+But also I've had a couple of conversations with people who are much more serious.
+
+230
+00:15:33,320 --> 00:15:33,640
+Um
+
+231
+00:15:34,040 --> 00:15:43,480
+thinkers about science fiction than I am who have said, Oh, I'd have done it and I kind of went, Did you tick the box when you joined the convention saying I would like to be on the programme?
+
+232
+00:15:43,480 --> 00:15:45,080
+Because if you do not do that
+
+233
+00:15:45,060 --> 00:15:47,780
+The chances you're going to be on the program are tidy.
+
+234
+00:15:47,780 --> 00:15:52,420
+You know, you need to make yourself available to the program team, even for Novicon.
+
+235
+00:15:52,420 --> 00:15:53,060
+Who knew?
+
+236
+00:15:53,060 --> 00:15:54,900
+So, but the programme's pretty good this year.
+
+237
+00:15:54,900 --> 00:15:57,940
+Our um guest of honour is Uma McCormack
+
+238
+00:15:57,759 --> 00:16:02,079
+And it is also the sixtieth anniversary of Star Trek and we had a panel about that.
+
+239
+00:16:02,079 --> 00:16:10,480
+So that was and apparently lots of people were wearing their Star Trek clubber the um yesterday, though I wasn't because I don't
+
+240
+00:16:10,900 --> 00:16:13,060
+own any Star Trek Clubber?
+
+241
+00:16:13,060 --> 00:16:17,140
+I mean, are you fully out of the t-shirt game or is there a niche here for you?
+
+242
+00:16:17,140 --> 00:16:17,860
+What?
+
+243
+00:16:17,860 --> 00:16:19,620
+Star Trek Clubber?
+
+244
+00:16:19,620 --> 00:16:23,940
+Yeah, well unauthorized serial numbers filed off Star Trek Clubber
+
+245
+00:16:23,740 --> 00:16:25,980
+No, Ina unauthorized anything, no.
+
+246
+00:16:25,980 --> 00:16:35,180
+I mean I I kind of do pop culture adjacent stuff where although it is relevant to a particular show, it doesn't use any of the IP for that show, such as
+
+247
+00:16:35,240 --> 00:16:37,320
+things with blue telephone boxes on them.
+
+248
+00:16:37,320 --> 00:16:44,040
+Yes, but should be but should be there's a line where you could do pop culture adjacent Star Trek shirts that would work.
+
+249
+00:16:44,040 --> 00:16:46,120
+Oh captain my captain.
+
+250
+00:16:45,759 --> 00:16:47,040
+Yeah, that sort of thing.
+
+251
+00:16:47,519 --> 00:16:49,519
+I could, but I'm kind of out of the t-shirt game.
+
+252
+00:16:49,519 --> 00:16:54,720
+I mean I'm not saying I'm out of it forever, but I I'd have to kind of want to get some work done.
+
+253
+00:16:55,920 --> 00:16:58,639
+Right, we I'm seeing I'm seeing the problem
+
+254
+00:16:58,940 --> 00:16:59,580
+Yeah.
+
+255
+00:16:59,580 --> 00:17:01,340
+But you're having a good time at Novicon.
+
+256
+00:17:01,340 --> 00:17:03,260
+I'm having a lovely time at Novicon.
+
+257
+00:17:03,260 --> 00:17:11,820
+Um there are lots of nice people here to chat to and and and it remains a very comfortable hotel to hang out in apart from sort of the things that are wrong with it which are I you know
+
+258
+00:17:11,860 --> 00:17:14,819
+all the things that are wrong with hotels that are as old as this one is.
+
+259
+00:17:14,819 --> 00:17:23,860
+Um I don't mind the fact that we're going back to N Nottingham, but I do like the fact that Buxton is right there, which is is is not really true for the Nottingham Hotel, which is about a mile out of town.
+
+260
+00:17:23,860 --> 00:17:25,459
+It's not very far out of town and it's
+
+261
+00:17:25,460 --> 00:17:29,780
+And there are things on the way, it's not like it's it's not in a barren wasteland or anything.
+
+262
+00:17:30,020 --> 00:17:34,500
+Nottingham has shops that sell board games and board game cafes.
+
+263
+00:17:34,160 --> 00:17:34,960
+Good, good.
+
+264
+00:17:35,120 --> 00:17:37,200
+And also a good friend of mine called Fred.
+
+265
+00:17:37,200 --> 00:17:39,360
+I bet it has a load of charity shops as well.
+
+266
+00:17:39,360 --> 00:17:40,240
+Oh yeah, load.
+
+267
+00:17:40,240 --> 00:17:40,720
+But no.
+
+268
+00:17:40,720 --> 00:17:46,560
+I I uh and also I can get to Nottingham for only twenty pounds, but only if I take a four and a half hour
+
+269
+00:17:46,840 --> 00:17:48,120
+Uh coach journey.
+
+270
+00:17:48,120 --> 00:17:49,000
+So hmm.
+
+271
+00:17:49,799 --> 00:17:50,440
+Yeah.
+
+272
+00:17:50,440 --> 00:17:51,000
+Yep.
+
+273
+00:17:51,000 --> 00:17:51,480
+Tricky.
+
+274
+00:17:51,480 --> 00:17:53,320
+But yeah, I'm glad you're enjoying Novicon.
+
+275
+00:17:53,320 --> 00:17:57,720
+Oh, yeah, Novicon's gonna be Halloween weekend next year, which is really weird.
+
+276
+00:17:57,260 --> 00:18:05,980
+Yeah, I have to be honest, we were discussing this, uh uh me, Neil, Nick and Ispani were discussing this at Fireworks Night yesterday.
+
+277
+00:18:05,980 --> 00:18:07,980
+And I assume that's because they can't get the
+
+278
+00:18:08,060 --> 00:18:18,140
+uh Nottingham Hotel uh for early n November, but I it's uh Neil asked whether there's a big culture of costuming at Novicon that could lean in to the Halloween vibes.
+
+279
+00:18:19,740 --> 00:18:21,180
+Which was very funny
+
+280
+00:18:20,880 --> 00:18:28,160
+Yeah, so I I think the issue is that if they can't get early November, but if they go a week earlier, that is Bristolcom's week.
+
+281
+00:18:28,160 --> 00:18:31,200
+And you don't want to smack on top of Bristolcombe.
+
+282
+00:18:30,779 --> 00:18:37,179
+No, if you can't do early November I understand why they've done what they've done, but Yeah, I think they they're a bit constrained uh they have to go with that.
+
+283
+00:18:37,260 --> 00:18:44,299
+Novicon has been a little bit in October quite often, but this is the first time it's been entirely in October
+
+284
+00:18:44,320 --> 00:18:48,160
+since Novicon four in nineteen seventy four.
+
+285
+00:18:48,160 --> 00:18:49,280
+So that's a while.
+
+286
+00:18:49,280 --> 00:18:53,200
+But also I will say that when you say it's been partly in October quite often
+
+287
+00:18:53,100 --> 00:18:56,140
+It's not been partly in October since I was born.
+
+288
+00:18:56,140 --> 00:18:58,220
+So not all that often.
+
+289
+00:18:58,220 --> 00:19:00,220
+The last one was 1987.
+
+290
+00:19:00,220 --> 00:19:01,500
+Yes, very recent.
+
+291
+00:19:01,500 --> 00:19:03,580
+I said often, not recently.
+
+292
+00:19:03,580 --> 00:19:05,179
+Well and also there's only been four.
+
+293
+00:19:05,179 --> 00:19:06,380
+Is four often
+
+294
+00:19:06,380 --> 00:19:07,980
+Four out of fifty is not often.
+
+295
+00:19:07,980 --> 00:19:10,060
+And nineteen eighty seven is not recent.
+
+296
+00:19:10,060 --> 00:19:11,660
+Occasionally, occasionally.
+
+297
+00:19:11,660 --> 00:19:13,340
+Are we happy with occasionally?
+
+298
+00:19:13,340 --> 00:19:15,900
+Occasionally historically, yes.
+
+299
+00:19:16,380 --> 00:19:18,140
+I'm I'm I feel fine with it.
+
+300
+00:19:18,140 --> 00:19:21,260
+What el what else are you gonna be up to?
+
+301
+00:19:20,480 --> 00:19:23,760
+Uh no, once you finished recording this podcast enough for you.
+
+302
+00:19:23,840 --> 00:19:28,160
+Well, I have been um going for a swim every day and using the gym.
+
+303
+00:19:28,160 --> 00:19:34,880
+And I'm on uh I'm on a programme at lunchtime and then I guess there is a closing ceremony and then I did a very good job of
+
+304
+00:19:34,940 --> 00:19:39,019
+eating exactly half my dinner on Friday night when we went out to a Greek restaurant.
+
+305
+00:19:39,019 --> 00:19:43,340
+And so the other half of the dinner is sitting in my bedroom fridge and I'm gonna have it for my lunch.
+
+306
+00:19:43,340 --> 00:19:43,659
+So
+
+307
+00:19:44,060 --> 00:19:47,500
+Um and then more drinking and socializing and hanging out.
+
+308
+00:19:47,500 --> 00:19:49,180
+And then tomorrow we go home.
+
+309
+00:19:49,180 --> 00:19:56,620
+We catch a train in the morning and every time I think, oh no, we should be planning to leave Buxta a bit later and go for a walk, but we don't
+
+310
+00:19:55,900 --> 00:20:04,220
+I mean if I actually planned it then it would absolutely it would rain a lot all day and be foggy and cold
+
+311
+00:20:03,960 --> 00:20:08,360
+It's only it's only when I don't want when I don't think of staying later that the weather is lovely.
+
+312
+00:20:08,360 --> 00:20:10,440
+Because Buxton is in a lovely, lovely area.
+
+313
+00:20:10,440 --> 00:20:13,080
+It's very beautiful walks, just very close to the hotel.
+
+314
+00:20:13,080 --> 00:20:16,600
+You don't need to go any distance and you're well out into beautiful countryside.
+
+315
+00:20:16,600 --> 00:20:17,240
+Nice
+
+316
+00:20:22,780 --> 00:20:24,860
+Do we have any letters of comment?
+
+317
+00:20:24,860 --> 00:20:26,380
+Uh a handful.
+
+318
+00:20:26,380 --> 00:20:28,860
+Guess who sent us a letter of comment?
+
+319
+00:20:28,660 --> 00:20:31,380
+We've got a letter of comment from Christopher J.
+
+320
+00:20:31,380 --> 00:20:32,500
+Garcia.
+
+321
+00:20:32,500 --> 00:20:34,100
+Ah, good for Chris.
+
+322
+00:20:34,100 --> 00:20:40,500
+Yeah, so it we got very interesting letter from Chris because what we talked about on the last show was whether it was you know, was the
+
+323
+00:20:40,919 --> 00:20:45,320
+age at which you can be an accom unaccompanied minor at SF Cons.
+
+324
+00:20:45,320 --> 00:20:49,720
+And obviously Chris is a person with kids of the relevant age range
+
+325
+00:20:50,000 --> 00:20:52,160
+at this moment, unlike the three of us.
+
+326
+00:20:52,160 --> 00:20:53,600
+So that was quite interesting.
+
+327
+00:20:53,600 --> 00:21:02,240
+Chris says he's hoping to get to Montreal and this is a decent change, although still Bela Luce in Quebec would be scary thing.
+
+328
+00:21:01,700 --> 00:21:04,740
+JP would just find a Tim Hortons and gorge.
+
+329
+00:21:04,740 --> 00:21:08,019
+I think I'm probably more on JP's wavelength there.
+
+330
+00:21:08,019 --> 00:21:12,820
+But at local cons where Chris is, the age of free-range children is twelve.
+
+331
+00:21:12,200 --> 00:21:20,360
+Chris did once lose the king kids at a con, but it was in the hotel room where JP, then four, had gone into the closet, gone behind the ironing board with a copy of the Flash Omnibus and fallen asleep.
+
+332
+00:21:20,360 --> 00:21:22,200
+It took me an hour to find him.
+
+333
+00:21:21,760 --> 00:21:29,600
+I he I did that with my mum before I could crawl, my mum and dad and uh uh uh like were staying in Southampton and I was with them
+
+334
+00:21:29,300 --> 00:21:34,180
+And uh mum put me on the bed and then she turned around to get something out of the suitcase and turned back around and I was gone.
+
+335
+00:21:34,180 --> 00:21:37,140
+And I had rolled off the bed and then rolled under the bed.
+
+336
+00:21:37,140 --> 00:21:39,060
+I am a sneaky boy.
+
+337
+00:21:38,640 --> 00:21:49,040
+Chris also mentions that second conventions of countries are a thing that um like is much more a thing in the US, um, because like they have he mentioned Westercon and Deep South Con.
+
+338
+00:21:48,580 --> 00:21:51,940
+And I did not realise that Westacon and Eastercon are the exact same age.
+
+339
+00:21:52,340 --> 00:21:54,180
+They both started in the same year.
+
+340
+00:21:54,820 --> 00:21:58,020
+Um but Westacon is of course coming to the end.
+
+341
+00:21:58,180 --> 00:22:02,500
+Think that might mean Eastercon is the second oldest regular
+
+342
+00:22:02,820 --> 00:22:04,820
+convention, but I might be wrong.
+
+343
+00:22:05,060 --> 00:22:06,420
+Wh which one's the oldest?
+
+344
+00:22:06,420 --> 00:22:07,300
+Welcome.
+
+345
+00:22:07,300 --> 00:22:08,260
+Oh, yes.
+
+346
+00:22:08,260 --> 00:22:08,660
+Okay.
+
+347
+00:22:08,660 --> 00:22:10,260
+I probably should have known that, shouldn't I?
+
+348
+00:22:10,260 --> 00:22:11,380
+I mean you yeah.
+
+349
+00:22:11,380 --> 00:22:11,620
+Um
+
+350
+00:22:15,380 --> 00:22:20,340
+I understand why you didn't think of it, but yes, I think Woolcon is the oldest and then
+
+351
+00:22:20,660 --> 00:22:22,980
+East Con is the second oldest, I think.
+
+352
+00:22:22,980 --> 00:22:30,100
+I think I was thinking that there would have been some kind of regional con that was older, but I presume there were regional cons like maybe on the west coast that have
+
+353
+00:22:30,160 --> 00:22:33,440
+uh East Coast that have died before WorldCons.
+
+354
+00:22:33,440 --> 00:22:36,000
+So Yeah, the other ones I can't remember where I was reading it.
+
+355
+00:22:36,000 --> 00:22:40,880
+I should have I um I'll try and find it and put a link in the show notes listeners, but if I don't then you know I didn't find it.
+
+356
+00:22:40,880 --> 00:22:41,200
+Um
+
+357
+00:22:41,260 --> 00:22:47,900
+But the other two, like the uh kind of go back a while, are BossCon and No, hang on, am I thinking of the right ones?
+
+358
+00:22:47,900 --> 00:22:49,260
+I found the article.
+
+359
+00:22:49,340 --> 00:22:52,700
+It was Smoth News, volume 5, issue 46.
+
+360
+00:22:52,700 --> 00:23:01,100
+For those who don't know, Smoth News is uh edited by Petrea Mitchell and it's a Substack and um she wrote an article about Westercom bowing out.
+
+361
+00:23:00,600 --> 00:23:05,320
+And she says, only a few conventions can claim to be as old as Westacon or older.
+
+362
+00:23:05,320 --> 00:23:09,799
+The UK's National Science Fiction Convention was also first held in 1948.
+
+363
+00:23:09,779 --> 00:23:16,899
+Boscon in Boston, Philcon in the Philadelphia area, and the World Science Fiction Convention are the only other survivors from the era.
+
+364
+00:23:16,899 --> 00:23:19,220
+So then there were four.
+
+365
+00:23:19,080 --> 00:23:21,240
+Farewell, Westagon, and thank you.
+
+366
+00:23:21,240 --> 00:23:22,600
+That's a bit sad, isn't it?
+
+367
+00:23:22,600 --> 00:23:23,160
+Yes.
+
+368
+00:23:23,160 --> 00:23:28,280
+I really hope I don't live to see the end of our way of fandom.
+
+369
+00:23:28,140 --> 00:23:30,780
+But I am sort of dimly aware it is a possibility.
+
+370
+00:23:30,780 --> 00:23:33,820
+And that's one of the reasons why we're doing a podcast about it.
+
+371
+00:23:33,820 --> 00:23:40,780
+I I I mean, I I'm I'm gonna say uh there's a bunch of people out there who believe it's already happened.
+
+372
+00:23:41,960 --> 00:23:46,520
+I will tell you about it at length in the Novicon bar.
+
+373
+00:23:46,520 --> 00:23:49,640
+If you want to meet them, you could go to Novicon or Corflu.
+
+374
+00:23:51,700 --> 00:23:52,660
+Uh yeah.
+
+375
+00:23:52,660 --> 00:23:55,220
+Actually a lot of them don't come to even know the connector.
+
+376
+00:23:55,300 --> 00:23:57,140
+Lots of them just whine about it on the internet.
+
+377
+00:23:57,140 --> 00:23:58,660
+No, fair, fair, fair.
+
+378
+00:23:58,660 --> 00:24:00,180
+We also heard from
+
+379
+00:24:00,380 --> 00:24:02,300
+We heard from we heard from Kate MacDonald.
+
+380
+00:24:02,300 --> 00:24:09,740
+Basically I said Kate send us a Bristol Corn report and Kate has sent a wonderfully long and detailed Bristol Con report actually.
+
+381
+00:24:09,460 --> 00:24:10,900
+Thank you very much, Kate.
+
+382
+00:24:10,900 --> 00:24:13,140
+It was more than I was thinking anyone would send.
+
+383
+00:24:13,140 --> 00:24:22,660
+So Kate's report, which I will not read out in full, uh, but Kate says that the first year they weren't behind a dealer's table, so they got kind of more of a sense of the con
+
+384
+00:24:23,320 --> 00:24:31,400
+Um they managed to get parking, um, which is uh in short supply at BristolCon and it was very well organized.
+
+385
+00:24:31,400 --> 00:24:32,360
+They did say that the
+
+386
+00:24:32,640 --> 00:24:40,240
+Uh one of the colleagues of the con organizers had died very unexpectedly shortly before the COM, and so all the things he had been organizing need to be rescued.
+
+387
+00:24:40,240 --> 00:24:41,280
+I didn't know about
+
+388
+00:24:41,260 --> 00:24:45,820
+That I'm not sure exactly who that was, but you know, our condolences to the Bristolcon organizers.
+
+389
+00:24:45,820 --> 00:24:51,260
+Kate deposited books with Sperry Stone books in the dealer's room who were selling Indie Author's books.
+
+390
+00:24:51,260 --> 00:24:53,340
+I don't know Sperry Stone books
+
+391
+00:24:54,019 --> 00:24:56,740
+Anyone know Sperry Stone Books?
+
+392
+00:24:56,740 --> 00:24:57,700
+I should look up who they are.
+
+393
+00:24:57,940 --> 00:25:00,260
+I'm not immediately familiar with them.
+
+394
+00:25:00,260 --> 00:25:02,820
+No, I mean I'm very ha glad to have more indie publishers.
+
+395
+00:25:02,820 --> 00:25:08,500
+Okay, this is not Perry Stone Books, which is thank you, I'm uh internet.
+
+396
+00:25:08,720 --> 00:25:13,040
+No, I I googled and I got I got that as well, Liz.
+
+397
+00:25:13,040 --> 00:25:18,640
+Um, and I can't find them on the internet.
+
+398
+00:25:18,340 --> 00:25:19,220
+No, okay.
+
+399
+00:25:19,220 --> 00:25:22,740
+In which case, Sperry Stone Books, you need better SEO.
+
+400
+00:25:22,740 --> 00:25:27,460
+And since we get about a dozen spam emails every week offering to enhance our SEO if you
+
+401
+00:25:27,919 --> 00:25:29,760
+like any of them we can pass them on.
+
+402
+00:25:29,760 --> 00:25:35,200
+Kate also said visitors numbers were down on Saturday due to wet weather so sales were a bit low.
+
+403
+00:25:35,200 --> 00:25:35,520
+Um
+
+404
+00:25:35,779 --> 00:25:41,779
+The art room was very large, there were n two nice panel rooms with lots of panels, and the tech was great.
+
+405
+00:25:41,779 --> 00:25:47,460
+Yeah, it sounds like Kate had a great time at a small but well practised com.
+
+406
+00:25:47,460 --> 00:25:49,139
+And there's a book swap table
+
+407
+00:25:48,760 --> 00:25:49,400
+Hmm.
+
+408
+00:25:49,400 --> 00:25:52,440
+I do love I do love book swaps.
+
+409
+00:25:52,440 --> 00:25:57,640
+Oh, I forgot, maybe the most important thing, there was a sew on fabric Bristol Con badge.
+
+410
+00:25:57,580 --> 00:25:58,780
+the registration pack.
+
+411
+00:25:58,780 --> 00:26:10,220
+Which I believe we can take no credit for, but we did suggest on an Octhor previously that Conn should do so on fabric badges and then you could like have a tote bag covered in all your con badges to show how many cons you've been to.
+
+412
+00:26:10,220 --> 00:26:12,460
+Well done Bristol Con for starting that off.
+
+413
+00:26:12,540 --> 00:26:13,740
+Without having to do anything.
+
+414
+00:26:13,740 --> 00:26:14,700
+We manifested it.
+
+415
+00:26:14,700 --> 00:26:17,180
+Yeah, the some some of the conventions have had this.
+
+416
+00:26:17,180 --> 00:26:21,020
+Yeah, I mean I yeah, I assume I assume that that is true.
+
+417
+00:26:20,580 --> 00:26:27,060
+I mean I think Illustrious the Eastercon had one as part of it because it had a kind of that's probably where we started.
+
+418
+00:26:27,060 --> 00:26:30,740
+Yes, we are now replicating the podcast we did a while ago.
+
+419
+00:26:30,200 --> 00:26:34,360
+We are recapitulating previous podcasts.
+
+420
+00:26:34,360 --> 00:26:36,279
+We never do we never normally do that.
+
+421
+00:26:36,279 --> 00:26:37,880
+I mean it's always good, right?
+
+422
+00:26:37,880 --> 00:26:41,080
+Well normally I try and notice when we're doing it and say stop that.
+
+423
+00:26:41,080 --> 00:26:41,639
+Stop it!
+
+424
+00:26:41,639 --> 00:26:42,440
+Stop it now
+
+425
+00:26:42,300 --> 00:26:50,780
+Neil Artenstein wrote to us on Facebook saying, I was just listening to the discussion about the size of our ACON and he was at a college reunion in twenty twenty four
+
+426
+00:26:50,800 --> 00:26:56,000
+And one of his classmates helps run the LA Comic Convention, which takes place in the LA Convention Center.
+
+427
+00:26:56,000 --> 00:26:59,280
+And he asked if classmate knew anything about Worldcon.
+
+428
+00:26:59,260 --> 00:27:02,059
+and uh he had no idea what they were talking about.
+
+429
+00:27:02,059 --> 00:27:05,580
+And um the LA Comic Convention draws a hundred and twenty thousand fans every year.
+
+430
+00:27:05,580 --> 00:27:13,100
+I and obviously twenty twenty four, maybe that's before the LA Com promotion apparatus had properly gotten its like into the swing of things, but
+
+431
+00:27:12,800 --> 00:27:19,200
+I bet if you'd asked people in Chimera in twenty twenty-two whether they was a aware of Glasgow in twenty twenty-four, they would have said yes, yes we are.
+
+432
+00:27:19,200 --> 00:27:22,640
+And I know that Chimera is a book festival, not a comic convention, but like
+
+433
+00:27:22,840 --> 00:27:23,480
+I don't know.
+
+434
+00:27:23,480 --> 00:27:28,440
+I think that might speak to failures to engage LA fandom that we were discussing last time.
+
+435
+00:27:28,440 --> 00:27:30,039
+So that was an interesting tidbit.
+
+436
+00:27:30,039 --> 00:27:31,160
+Thank you very much, Neil.
+
+437
+00:27:31,220 --> 00:27:41,540
+We also heard on Facebook from Farah, who says that Farah brought Pochka, uh their cat, to Odyssey.
+
+438
+00:27:41,279 --> 00:27:46,399
+Easter comp, which I think is twenty ten, uh but was in a hotel room not wandering the floor.
+
+439
+00:27:46,399 --> 00:27:54,880
+And far as current cat has roamed a cat show on a lead, and should Freddie Percury, the name of the cat, come to unconfined
+
+440
+00:27:54,960 --> 00:28:02,400
+I mean I'm generally cat positive and like, yes, bring your cat to Eastercom, but I do not know if cats would actually enjoy Eastercom.
+
+441
+00:28:02,400 --> 00:28:05,920
+But yes, Farah, if you think Freddie would enjoy it
+
+442
+00:28:06,060 --> 00:28:09,260
+then I will happily come and like say hello to Freddie.
+
+443
+00:28:09,660 --> 00:28:15,740
+I'm just gonna check you probably want to check how the Crown Plaza is with cats.
+
+444
+00:28:15,340 --> 00:28:15,820
+Yes.
+
+445
+00:28:15,820 --> 00:28:17,179
+I think this goes without saying.
+
+446
+00:28:17,179 --> 00:28:19,020
+It may not be a cat-friendly hotel.
+
+447
+00:28:19,020 --> 00:28:28,059
+I mean, yeah, I think I think if if Freddie would enjoy the convention and the convention would enjoy Freddie, then it will be a beautiful union of of cat and convention.
+
+448
+00:28:27,740 --> 00:28:28,380
+Exactly.
+
+449
+00:28:28,380 --> 00:28:33,580
+Um but if either of those things are not true, then um then it will be a less beautiful union and is to be avoided.
+
+450
+00:28:33,900 --> 00:28:34,380
+Okay.
+
+451
+00:28:34,380 --> 00:28:40,540
+I will just say that attempting to search for whether the Crown Plaza in Glasgow uh allows cats
+
+452
+00:28:40,640 --> 00:28:50,160
+has me brought me to the page of uh Scotiacon Scotland's first and currently only furry convention, which is in the Crown Plaza in 2027.
+
+453
+00:28:50,160 --> 00:28:50,480
+So
+
+454
+00:28:50,760 --> 00:28:53,799
+And we will put a link in the show notes, listeners.
+
+455
+00:28:53,799 --> 00:28:58,840
+Uh I am almost certain that is on the radar of the Eastercom uh attendees
+
+456
+00:28:58,660 --> 00:28:59,540
+Absolutely.
+
+457
+00:28:59,540 --> 00:29:04,740
+Uh Eastercon organizers t to go and visit, because yeah, it's like two months before in the same hotel.
+
+458
+00:29:04,740 --> 00:29:05,220
+Brilliant.
+
+459
+00:29:05,220 --> 00:29:07,700
+Our theme for 2027 is massive in the metropolis.
+
+460
+00:29:07,700 --> 00:29:11,860
+Get ready to get your rrrr on and stomp into town in monstrous fashion.
+
+461
+00:29:11,100 --> 00:29:16,380
+Are you here to tear things up and bring the house down or are you one of the city's valiant defenders ready to stand up to the incoming threat?
+
+462
+00:29:16,539 --> 00:29:17,740
+It's only hundred quid.
+
+463
+00:29:17,740 --> 00:29:20,620
+It's all kai it's all kaiju themed.
+
+464
+00:29:20,340 --> 00:29:21,059
+Mm.
+
+465
+00:29:23,299 --> 00:29:28,260
+No, it's it's the fifth to the eighth of February, but registration shuts at the end of November, which
+
+466
+00:29:28,440 --> 00:29:29,320
+Like, wow.
+
+467
+00:29:29,320 --> 00:29:37,559
+Like that is a two month gap between not being able to go like not being able to buy uh membership and like the convention.
+
+468
+00:29:37,559 --> 00:29:39,240
+That's that's that seems quite long to me.
+
+469
+00:29:39,240 --> 00:29:39,960
+I wonder
+
+470
+00:29:39,800 --> 00:29:42,840
+If we've got any fairies listening, is that is that typical?
+
+471
+00:29:42,840 --> 00:29:50,200
+Yes, well our anime correspondent said that's very common in anime fandom as well, that you need to book early and they close memberships.
+
+472
+00:29:49,660 --> 00:29:56,220
+Cause like when we did Tain Tide Games Deso, I would espa estimate like eighty five percent of our memberships were in the last two weeks.
+
+473
+00:29:56,220 --> 00:29:57,020
+Mm.
+
+474
+00:29:57,020 --> 00:29:58,220
+So like I
+
+475
+00:29:58,360 --> 00:30:05,000
+Wonder oh yeah, I wonder how they I guess that's maybe just a a difference between gaming fandom and like anime and furry fandom.
+
+476
+00:30:05,000 --> 00:30:06,679
+But that is very interesting
+
+477
+00:30:06,100 --> 00:30:15,220
+So I have gone and found this on the B Sky already and uh basically um they're closing early because they are gonna fill up and they don't want to overcrowd things.
+
+478
+00:30:16,419 --> 00:30:19,460
+Sounds like last year they were overly busy
+
+479
+00:30:19,460 --> 00:30:22,260
+Because as we know, Bob, the Crown Plaza is not that big.
+
+480
+00:30:22,260 --> 00:30:22,500
+Yeah.
+
+481
+00:30:22,740 --> 00:30:23,060
+True.
+
+482
+00:30:23,060 --> 00:30:29,380
+And now I'm just thinking of a porcupine kaiju walking through the halls of the Crown Plaza.
+
+483
+00:30:29,460 --> 00:30:33,540
+I've put a link in the show notes, listeners, and if you're into interested in attending, then get your
+
+484
+00:30:33,580 --> 00:30:35,500
+Get your membership buying skates on.
+
+485
+00:30:35,500 --> 00:30:40,540
+Yeah, and then you can wear your fursuit to Novicon next year because it's on Halloween.
+
+486
+00:30:40,540 --> 00:30:46,620
+I think we can say confidently that Novicon is England's number one furry convention.
+
+487
+00:30:45,700 --> 00:30:48,419
+I think we can say confidently that it's not.
+
+488
+00:30:48,419 --> 00:30:51,380
+I mean it might be Ling's number one beardy convention.
+
+489
+00:30:51,380 --> 00:30:53,059
+More beards than a camera festival.
+
+490
+00:30:53,059 --> 00:30:56,980
+The camera's just told me I'll soon be able to put my life membership card in my Apple wallet.
+
+491
+00:30:56,980 --> 00:30:58,100
+I am very excited.
+
+492
+00:30:58,100 --> 00:31:00,580
+Well if I'd known they were doing that I wouldn't have quit.
+
+493
+00:31:06,220 --> 00:31:07,820
+Myself and
+
+494
+00:31:08,460 --> 00:31:17,500
+Nick Clark and Neil Harrison and Hispani Sheriff are helping run the science fiction and fantasy day at the Books on Tyne.
+
+495
+00:31:17,340 --> 00:31:18,460
+Literary Festival.
+
+496
+00:31:18,460 --> 00:31:30,940
+So the Books on Tyne Literary Festival is running between the nineteenth and twenty-eighth of November at the Lytton Phil and Newcastle City Libraries, both of which are very close to the train station.
+
+497
+00:31:30,540 --> 00:31:37,740
+But on the twenty-sixth of November, we are doing four events which are specifically SF and Fantasy.
+
+498
+00:31:37,740 --> 00:31:42,140
+So we have the first one is Small, Strange, and Perfectly Formed.
+
+499
+00:31:41,940 --> 00:31:47,460
+which is a round table about small presses and northeast publishing, but from uh science fiction.
+
+500
+00:31:47,460 --> 00:31:54,419
+And then we've got uh events with Grace Curtis and with Francis Harding and with Adrian Trakowski and Emma Newman.
+
+501
+00:31:54,419 --> 00:31:56,179
+Um so I'm interviewing
+
+502
+00:31:56,160 --> 00:32:02,000
+Adrian and Emma, and they will be talking about among other things their recent books in in each case.
+
+503
+00:32:02,000 --> 00:32:04,000
+And you can buy a ticket
+
+504
+00:32:03,860 --> 00:32:06,980
+For all four events for twenty pounds if you fancy coming along.
+
+505
+00:32:06,980 --> 00:32:08,260
+And I think it will be good.
+
+506
+00:32:08,260 --> 00:32:09,620
+So I'm excited about that.
+
+507
+00:32:10,100 --> 00:32:11,539
+That'll sound pretty good
+
+508
+00:32:11,380 --> 00:32:15,700
+So you're just running a convention you're running a convention every three or four weeks on the mountain then, John?
+
+509
+00:32:15,860 --> 00:32:18,900
+Uh well okay, so this was this was um
+
+510
+00:32:19,419 --> 00:32:22,700
+Neil and so I was cottaging.
+
+511
+00:32:22,700 --> 00:32:23,660
+I was doing something.
+
+512
+00:32:23,660 --> 00:32:27,820
+I might not have been cottaging, but I was away last time this was running and
+
+513
+00:32:27,779 --> 00:32:36,419
+Neil, Nick and Hispania went to an event and they got talking to the person who organized it and they like got into like, well we run these things and like, you know, would you be interested in a club?
+
+514
+00:32:36,380 --> 00:32:37,740
+And the guy was like, yes.
+
+515
+00:32:37,740 --> 00:32:43,660
+And so Neil and Hispania mostly have been doing a bunch of stuff about that.
+
+516
+00:32:43,660 --> 00:32:46,620
+And I think it's fair to say that
+
+517
+00:32:47,120 --> 00:32:54,640
+I did not do anywhere near as much work on account of how I was working on LA Con 5 and then I was working on the Tinesar Games Expo and so
+
+518
+00:32:54,900 --> 00:33:04,020
+I have I have I've read the books by Emma and Adrian that I'm supposed to have read, and I have read a bunch of other books by Emma and Adrian.
+
+519
+00:33:03,500 --> 00:33:04,460
+I like Emma.
+
+520
+00:33:04,460 --> 00:33:11,180
+Uh sh so she was nominated for the Best Series Hugo Award in twenty twenty for her quartet, which starts with Planet Fall.
+
+521
+00:33:11,180 --> 00:33:12,860
+And Planet Fall is really good.
+
+522
+00:33:13,020 --> 00:33:14,140
+Highly recommend.
+
+523
+00:33:14,140 --> 00:33:16,700
+And yeah, she w I really like her writing.
+
+524
+00:33:16,700 --> 00:33:18,380
+Um and she should do more things.
+
+525
+00:33:18,380 --> 00:33:23,820
+Um and obviously Agent Tchaikovsky, uh friend of the pod and god emperor of British science fiction.
+
+526
+00:33:23,820 --> 00:33:25,580
+Is he actually a friend of the pod?
+
+527
+00:33:25,580 --> 00:33:26,540
+Are we li are we
+
+528
+00:33:26,940 --> 00:33:27,899
+Does he have that status?
+
+529
+00:33:27,899 --> 00:33:28,860
+Does he know who we are?
+
+530
+00:33:28,860 --> 00:33:29,820
+He knows who I am.
+
+531
+00:33:29,820 --> 00:33:30,860
+Alright, well there we go then.
+
+532
+00:33:30,860 --> 00:33:32,460
+Oh you've interviewed him before, haven't you?
+
+533
+00:33:32,460 --> 00:33:35,019
+So therefore he's definitely a fan of the pod.
+
+534
+00:33:35,019 --> 00:33:37,659
+Liz, you're gonna come over from Bangkok.
+
+535
+00:33:37,179 --> 00:33:38,700
+Uh what date is it again?
+
+536
+00:33:38,700 --> 00:33:40,780
+The twenty-sixth of November.
+
+537
+00:33:40,780 --> 00:33:42,940
+Ow and what day of the week is that?
+
+538
+00:33:42,940 --> 00:33:45,660
+Thursday, because it's a book festival
+
+539
+00:33:45,560 --> 00:33:48,200
+Yeah, you see Thursday is a bit tricky.
+
+540
+00:33:48,200 --> 00:33:56,680
+Yeah, so that's gonna be a little bit difficult for people from outside Newcastle or th who are working, yeah.
+
+541
+00:33:56,200 --> 00:33:57,240
+But it does sound pretty good.
+
+542
+00:33:57,240 --> 00:33:58,919
+Then I hope we get lots of local people.
+
+543
+00:33:58,919 --> 00:33:59,320
+Yes.
+
+544
+00:33:59,320 --> 00:34:02,200
+And all of Octhorpe's local listeners should go along.
+
+545
+00:34:02,200 --> 00:34:05,320
+You can meet John and also Adrian and Emma.
+
+546
+00:34:04,860 --> 00:34:13,500
+If you want to meet me, you can also come to the First Thursday meetings which are on the first Thursday at the Tineside Cinema Bar Cafe at uh 630.
+
+547
+00:34:13,159 --> 00:34:14,040
+uh every month.
+
+548
+00:34:14,040 --> 00:34:19,320
+But Adrian and Emma and Grace and Francis and small press publishers are very rarely there.
+
+549
+00:34:19,320 --> 00:34:22,360
+In fact I would venture so far to say they're never there.
+
+550
+00:34:22,360 --> 00:34:25,080
+Um so that that is really I think the pull.
+
+551
+00:34:26,780 --> 00:34:32,060
+Sadly I will not be there, but obviously we will we will ask you all about it in the next pod.
+
+552
+00:34:32,060 --> 00:34:33,260
+Yes.
+
+553
+00:34:32,960 --> 00:34:43,280
+It's really difficult to link to, so I'm just gonna link to the main event listing and like if you scroll through to the to the 26th you'll see the science fiction events listeners.
+
+554
+00:34:42,960 --> 00:34:48,880
+Because like they I think this is the first year they've done like a themed day, so there isn't a page for the themed day.
+
+555
+00:34:48,880 --> 00:34:51,200
+They're just like labeled on the event list
+
+556
+00:34:56,859 --> 00:34:58,300
+Anything else before picks?
+
+557
+00:34:58,460 --> 00:34:59,420
+Let's just do pics.
+
+558
+00:34:59,420 --> 00:35:02,220
+And Alison can go and enjoy the end of Novicom.
+
+559
+00:35:02,220 --> 00:35:02,859
+For this year.
+
+560
+00:35:02,859 --> 00:35:04,940
+Obviously not the end of Novicon in general.
+
+561
+00:35:04,940 --> 00:35:05,740
+That's what you think.
+
+562
+00:35:05,740 --> 00:35:07,660
+Right, so shall I go first?
+
+563
+00:35:07,260 --> 00:35:07,980
+Yes.
+
+564
+00:35:07,980 --> 00:35:15,660
+So my pick is Wicker, which is a film that I've wanted to see ever since laughing uproariously at the trailer.
+
+565
+00:35:15,380 --> 00:35:23,220
+Um Wicker is currently the number one film in the UK, so you probably have heard of it and it is a kind of sweet um medievalist
+
+566
+00:35:23,720 --> 00:35:34,359
+fake medieval comedy medieval fantasy about a woman who is played by Olivia Coleman called Fish Woman who um does not is not impressed by the
+
+567
+00:35:35,040 --> 00:35:43,600
+um marriage customs of the really rather bizarre village that she supplies fish to and so goes to get a
+
+568
+00:35:44,340 --> 00:35:49,140
+husband from the local basket weaver, Peter Dinklage.
+
+569
+00:35:49,140 --> 00:35:52,740
+Why she does this is not really explained.
+
+570
+00:35:52,820 --> 00:35:55,220
+Oh, but it's it's implied, isn't it?
+
+571
+00:35:55,220 --> 00:35:56,580
+Well she does it because
+
+572
+00:35:56,920 --> 00:36:01,000
+Yeah, she does it because Because she wants some she wants some good wood.
+
+573
+00:36:01,080 --> 00:36:03,000
+It wicker, it's wicker.
+
+574
+00:36:03,000 --> 00:36:04,840
+Well all right, but you know what I mean
+
+575
+00:36:04,859 --> 00:36:08,060
+I've I've I've I've I've not seen it, but I'm familiar with the discourse.
+
+576
+00:36:14,059 --> 00:36:18,220
+Well the great thing about this movie is that this these two will do anything, won't they?
+
+577
+00:36:18,220 --> 00:36:19,180
+Yep.
+
+578
+00:36:19,180 --> 00:36:20,700
+That's more or less right.
+
+579
+00:36:20,700 --> 00:36:26,779
+And he turns out to be a very satisfactory husband in a number of respects, including you know, like
+
+580
+00:36:27,040 --> 00:36:34,960
+uh fixing up the hut where they live and helping with the fishing and um providing good servicing.
+
+581
+00:36:35,360 --> 00:36:36,880
+Um it's just generally
+
+582
+00:36:37,140 --> 00:36:42,020
+And and so all of that is quite funny, but that of the film is much less funny than I was expecting.
+
+583
+00:36:42,020 --> 00:36:44,500
+It's a very sweet little love story.
+
+584
+00:36:44,500 --> 00:36:47,619
+It is very slight, but it's very well done at what it does.
+
+585
+00:36:47,619 --> 00:36:51,220
+It has what I think, and I am sixty-one years old
+
+586
+00:36:51,040 --> 00:36:55,040
+I think it has the funniest sound effect I have ever heard in a film.
+
+587
+00:36:55,040 --> 00:36:58,160
+So if you've seen it, you probably know which one I mean.
+
+588
+00:36:58,240 --> 00:36:59,040
+Amazing.
+
+589
+00:36:59,040 --> 00:37:03,600
+And in general, I thought it was a terribly good film in lots of respects, but
+
+590
+00:37:03,500 --> 00:37:05,420
+I also found it quite disquieting.
+
+591
+00:37:05,420 --> 00:37:13,020
+Um I I have some critical interest in films and one of the things I'm always interested in is depictions of slavery.
+
+592
+00:37:12,500 --> 00:37:20,980
+And one of the things about this film is that the there's a lot of sort of about the patriarchy and how what's going on here is um that the way that the women are treated in the village is a kind of
+
+593
+00:37:21,020 --> 00:37:28,780
+microcosm of the and over embellished example of the patriarchy in that they are very subservient to their husbands so they're not allowed to demonstrate
+
+594
+00:37:28,760 --> 00:37:30,120
+their own talents.
+
+595
+00:37:30,120 --> 00:37:40,440
+And this is most embodied in the form of Elizabeth DeBicke's Taylor's wife, who is both a better tailor than her husband and a better doctor than her father, who is hilariously played by Richard E.
+
+596
+00:37:40,520 --> 00:37:41,560
+Grant.
+
+597
+00:37:41,120 --> 00:37:48,640
+And she's very, very good in it and in fact she steals every scene she's in, which is quite something given that this is a film with an eight foot tall wicker man in it.
+
+598
+00:37:48,640 --> 00:37:51,200
+And it's just, you know, and so it's got that
+
+599
+00:37:51,240 --> 00:37:59,640
+But then also there's that they raise a lot of philosophical questions by di literally designing a man made out of wicker.
+
+600
+00:37:59,359 --> 00:38:03,760
+for Olivia Coleman and they don't really answer those questions.
+
+601
+00:38:03,760 --> 00:38:08,079
+I mean it's that's not what the films try to do which is fair enough but I was kind of going
+
+602
+00:38:08,340 --> 00:38:15,460
+Yeah, you know actually there's a lot of questions here about what is going on and whether this is
+
+603
+00:38:15,920 --> 00:38:25,840
+any way ethical if the sexes had been reversed, which they've been in lots of movies, um, where artificial people have been desi artificial women have been designed for men.
+
+604
+00:38:25,780 --> 00:38:32,020
+I don't think you get away in 2026 without really questioning a lot more thoroughly than the film does what's going on there.
+
+605
+00:38:32,020 --> 00:38:33,940
+But I liked it, you should all see it.
+
+606
+00:38:33,640 --> 00:38:36,520
+Um, it's amazing that films like this are made.
+
+607
+00:38:36,520 --> 00:38:44,680
+It's definitely I would have thought it's definitely gonna be on my Hugo ballot 'cause I don't think it's going to be better films about um Eight Foot Husbands Made of Wicker made this year.
+
+608
+00:38:44,920 --> 00:38:48,039
+And it's got some it's got some kind of quite effective
+
+609
+00:38:48,359 --> 00:38:49,640
+Folk horror as well.
+
+610
+00:38:49,640 --> 00:38:51,320
+It's a strange little movie.
+
+611
+00:38:51,560 --> 00:38:52,680
+Strange little movie.
+
+612
+00:38:52,680 --> 00:38:55,000
+Uh asks more questions than it answers.
+
+613
+00:38:55,000 --> 00:38:57,960
+But did you see it in Ford X?
+
+614
+00:38:57,960 --> 00:39:03,160
+I no, I saw it at um m is there a thing about this in Ford D X?
+
+615
+00:39:03,220 --> 00:39:05,220
+Yeah.
+
+616
+00:39:05,220 --> 00:39:06,339
+Oh yes.
+
+617
+00:39:08,260 --> 00:39:10,740
+And if you haven't seen it, you are gonna enjoy it.
+
+618
+00:39:10,740 --> 00:39:17,859
+They did a they did a special release of it um and we will put some descriptions, uh reports, live reports of it.
+
+619
+00:39:17,540 --> 00:39:18,180
+Yes.
+
+620
+00:39:18,180 --> 00:39:20,900
+They did a special release in 4DX.
+
+621
+00:39:20,900 --> 00:39:21,780
+Oh.
+
+622
+00:39:21,780 --> 00:39:26,580
+Basically, Alison, the review of the film in 4DX uh featured the word thrusting.
+
+623
+00:39:26,580 --> 00:39:28,180
+Several times.
+
+624
+00:39:27,940 --> 00:39:29,540
+Oh, I need to see this, obviously.
+
+625
+00:39:29,540 --> 00:39:31,220
+I didn't know I didn't know anything about this.
+
+626
+00:39:31,220 --> 00:39:36,099
+I just saw so um my local cinema has a seniors
+
+627
+00:39:36,920 --> 00:39:46,200
+thing where where if you could buy senior forest seniors and Meerkat movies two of you could go see a movie for six pounds forty five per pair which I I think is
+
+628
+00:39:46,559 --> 00:39:51,599
+It's you know, I like the there are very few benefits to being old and decrepit, but this is clearly one of them.
+
+629
+00:39:51,599 --> 00:39:56,160
+Uh but she also presumably went to s you can go and see films in the middle of the day if you want.
+
+630
+00:39:55,760 --> 00:39:57,840
+Yes, and it it is indeed in the middle of the day.
+
+631
+00:39:57,840 --> 00:40:00,880
+But you know, people who have a flexible working environment can do that as well.
+
+632
+00:40:00,880 --> 00:40:05,200
+And I used to do it quite a lot when I had a flexible working environment but was still working a lot of hours.
+
+633
+00:40:05,059 --> 00:40:07,140
+Uh so yeah, no, so Wicca, it's good.
+
+634
+00:40:07,140 --> 00:40:07,859
+Go see it.
+
+635
+00:40:07,859 --> 00:40:09,539
+Put it on your Hugo ballots.
+
+636
+00:40:09,539 --> 00:40:16,339
+We might try and see we might try and see Godzilla minus zero later, but I would like to see Wicca as well.
+
+637
+00:40:16,040 --> 00:40:19,080
+I think it probably is worth seeing in a in in the cinema if you can.
+
+638
+00:40:19,080 --> 00:40:23,240
+I don't I I mean I i I think it will lose something on on television.
+
+639
+00:40:23,240 --> 00:40:24,360
+My gut feeling was
+
+640
+00:40:24,440 --> 00:40:32,839
+that although I think you might be right, I think Godzilla Minus Zero is probably going to be more of a spectacle ins spectacle from a big screen perspective.
+
+641
+00:40:33,160 --> 00:40:34,520
+But I might be wrong.
+
+642
+00:40:34,359 --> 00:40:39,160
+Um but we don't have time to see both today, so it is definitely a choice of choosing one, unfortunately.
+
+643
+00:40:39,880 --> 00:40:48,520
+And I will put links, listeners, to the 40X reviews in the show notes once I've found once I've found the actual Tumblr post rather than a
+
+644
+00:40:48,559 --> 00:40:52,319
+Blue Sky reply to a blue sky post about the Tumblr post, which mmm.
+
+645
+00:40:52,319 --> 00:40:52,799
+Right.
+
+646
+00:40:52,799 --> 00:40:54,640
+Do you want to go, Liz?
+
+647
+00:40:54,640 --> 00:40:56,000
+Yes, I will go next.
+
+648
+00:40:56,000 --> 00:40:59,119
+I've only read one book since last week, so you're getting that book as my pick.
+
+649
+00:40:59,200 --> 00:41:03,279
+My pick is a book called Starshipped by Kat Sebastian.
+
+650
+00:41:02,300 --> 00:41:09,020
+I believe Kat Sebastian is a noted writer of historical romances that I haven't read, but this one was on offer, so I picked it up.
+
+651
+00:41:09,020 --> 00:41:17,260
+It's a contemporary romance about the two actors who are like the two leads in a moderately trashy science fiction show.
+
+652
+00:41:16,500 --> 00:41:19,540
+So the the setup is the show's been running for seven years.
+
+653
+00:41:19,540 --> 00:41:26,660
+It's a sort of thing where the younger lead is forever coming up with excuses to take his shirt off and there's all a lot of queer baiting and so on in it.
+
+654
+00:41:26,660 --> 00:41:29,060
+And then it's basically four hundred pages of them
+
+655
+00:41:29,640 --> 00:41:32,599
+sort of figuring out and having a romance.
+
+656
+00:41:32,599 --> 00:41:37,400
+It's all very tightly from the perspective of Simon, who's the slightly older one
+
+657
+00:41:37,140 --> 00:41:45,700
+who has uh anxiety and OCD and a lot of his life is about how to control, try and keep control of that.
+
+658
+00:41:45,460 --> 00:41:50,500
+and how he comes off to other people and how he approaches relationships and I liked it.
+
+659
+00:41:50,500 --> 00:41:56,180
+But it's very you get very deep into that perspective and then I felt maybe the other side of the pairing
+
+660
+00:41:56,359 --> 00:41:57,960
+was maybe a little underdone.
+
+661
+00:41:57,960 --> 00:42:04,520
+And it feels like yeah, there's some interesting things about like what what's it like to be rich and moderately famous
+
+662
+00:42:04,100 --> 00:42:08,100
+When in Simon's case he was wealthy before and in Charlie's case he wasn't.
+
+663
+00:42:08,100 --> 00:42:14,100
+Neither of them are kind of closeted, but they are out to different degrees and end up coming out to different degrees.
+
+664
+00:42:13,760 --> 00:42:22,560
+And there's also like some little hilarious interstitial bits which are supposedly extracts from a fan discord about the show which are kind of spot on and quite funny.
+
+665
+00:42:22,560 --> 00:42:23,920
+So yeah, I enjoyed it.
+
+666
+00:42:23,920 --> 00:42:25,200
+So good read.
+
+667
+00:42:24,780 --> 00:42:25,820
+It's fun time.
+
+668
+00:42:25,820 --> 00:42:27,099
+Intriguing.
+
+669
+00:42:27,099 --> 00:42:29,660
+Is that science fiction or is it genre adjacent?
+
+670
+00:42:29,660 --> 00:42:30,619
+No, it's not science fiction.
+
+671
+00:42:30,619 --> 00:42:34,619
+It's about people in science fiction TV show and the TV show is fictional.
+
+672
+00:42:34,100 --> 00:42:36,820
+But that's science fiction in a way.
+
+673
+00:42:36,820 --> 00:42:43,140
+I mean it's science fiction Jason enough that like dozens of people probably nominated for Hugos, but I would not say it is science fiction.
+
+674
+00:42:43,960 --> 00:42:45,000
+That's fair.
+
+675
+00:42:45,000 --> 00:42:46,040
+Shall I go?
+
+676
+00:42:46,040 --> 00:42:47,800
+Yeah, big thing, John, big thing.
+
+677
+00:42:47,800 --> 00:42:53,320
+I am going to pick The Price Is Everything by John McGoran.
+
+678
+00:42:53,320 --> 00:43:00,360
+This was one of the books I read as part of my reading for the Clark Award.
+
+679
+00:43:00,600 --> 00:43:05,640
+And it's one of the ones that didn't obviously get shortlisted, but I think it's worth a look.
+
+680
+00:43:05,300 --> 00:43:16,100
+This is a work of climate fiction and it's a work of i i it's a story about a man
+
+681
+00:43:16,760 --> 00:43:19,720
+who's slightly kinky and has a very bad day.
+
+682
+00:43:19,720 --> 00:43:25,240
+Um and basically it's a kind of very capitalist future which becomes
+
+683
+00:43:25,720 --> 00:43:29,000
+remarkably less capitalist over the course of the book.
+
+684
+00:43:29,000 --> 00:43:31,000
+And I just thought it was really good.
+
+685
+00:43:31,000 --> 00:43:38,119
+I'm sure it was long listed or shortlisted for an award somewhere, but I can't find anything about that, so I might be wrong.
+
+686
+00:43:37,780 --> 00:43:40,980
+Ah, it was long listed for the twenty twenty six Climate Prize.
+
+687
+00:43:40,980 --> 00:43:45,060
+Is it a mainstreamy book or is Genre Publisher book?
+
+688
+00:43:45,060 --> 00:43:46,260
+Solaris.
+
+689
+00:43:46,260 --> 00:43:48,099
+It's genrey, yeah.
+
+690
+00:43:47,600 --> 00:43:51,360
+I would say it's firmly in the genre side of the conversation.
+
+691
+00:43:51,360 --> 00:43:59,040
+And for those who don't know the the Climate Fiction Prize long list is 12 books, so being on the long list is like quite an achievement.
+
+692
+00:43:59,040 --> 00:44:00,560
+So yeah, I I would recommend it.
+
+693
+00:44:00,560 --> 00:44:01,280
+It was good
+
+694
+00:44:01,160 --> 00:44:03,400
+Interesting 'cause I haven't heard of it at all.
+
+695
+00:44:03,400 --> 00:44:04,040
+Hmm.
+
+696
+00:44:04,040 --> 00:44:09,000
+No, yeah, it's the same cause I think it is I I did enjoy it um very much
+
+697
+00:44:08,880 --> 00:44:14,400
+So so tell me more about the Climate Fiction Prize so I can sound erudite in my twelve thirty panel.
+
+698
+00:44:15,040 --> 00:44:17,680
+Well the climate I think is quite lightly done.
+
+699
+00:44:17,680 --> 00:44:20,320
+The climate is sort of an ever-present thing
+
+700
+00:44:20,620 --> 00:44:26,700
+through the novel, but it isn't ever like the plot isn't about the climate fiction.
+
+701
+00:44:26,700 --> 00:44:29,660
+The climate fiction is just like the entire world.
+
+702
+00:44:29,200 --> 00:44:32,000
+It's kinda hard to say it's about this part of climate because it's not.
+
+703
+00:44:34,960 --> 00:44:42,320
+Well, I think there is increasingly much climate fiction, which it is not about climate, but climate is just there because climate is going to be
+
+704
+00:44:42,520 --> 00:44:49,560
+very much a thing in the near future and you know, in the present, but I'm thinking the near future it even more.
+
+705
+00:44:49,560 --> 00:44:57,079
+And so it it's not they have to be explicit, Oh, this is a novel about climate, it's just that okay, if you're writing anything that's five, ten years in the future
+
+706
+00:44:57,240 --> 00:44:59,640
+That is gonna be something you have to write about.
+
+707
+00:44:59,640 --> 00:45:00,600
+There you go, Alison.
+
+708
+00:45:00,600 --> 00:45:02,040
+There is some fodder for your panel.
+
+709
+00:45:02,040 --> 00:45:03,000
+A little bit, yeah.
+
+710
+00:45:03,000 --> 00:45:05,080
+And that was the Oct Thought Podcast.
+
+711
+00:45:05,080 --> 00:45:06,600
+And it's goodbye from me.
+
+712
+00:45:06,600 --> 00:45:08,440
+And it's goodbye from me.
+
+713
+00:45:08,600 --> 00:45:10,200
+And it's goodbye from me
+
+714
+00:45:30,700 --> 00:45:31,340
+Right.
+
+715
+00:45:31,340 --> 00:45:32,220
+Are we done?
+
+716
+00:45:32,220 --> 00:45:32,940
+I think maybe.
+
+717
+00:45:32,940 --> 00:45:33,740
+That was very quick.
+
+718
+00:45:33,740 --> 00:45:39,180
+Are we we've got enough podcast here, it's just gonna be a little bit short, but I nobody nobody will notice.
+
+719
+00:45:38,800 --> 00:45:41,200
+I don't think it's gonna be a little bit short.
+
+720
+00:45:41,200 --> 00:45:42,720
+We haven't going for over an hour.
+
+721
+00:45:42,720 --> 00:45:45,200
+I think it's gonna be about the right length.
+
+722
+00:45:45,200 --> 00:45:47,440
+Whoa, hang on there.
+
+723
+00:45:47,240 --> 00:45:48,280
+Yay.
+
+724
+00:45:48,280 --> 00:45:49,080
+Now.
+
+725
+00:45:49,080 --> 00:45:51,160
+There may be some things that have to come out.
+
+726
+00:45:51,160 --> 00:45:52,440
+Whoa there.
+
+727
+00:45:52,440 --> 00:45:56,120
+I'm gonna start the campaign for making podcasts shorter.
+
+728
+00:45:56,120 --> 00:45:57,960
+Oh, the old CMPS
+
+729
+00:45:58,359 --> 00:46:02,920
+Or as I c or as I call it Cumps.
+
+730
+00:46:03,079 --> 00:46:04,440
+Camps, really.
+
+731
+00:46:04,440 --> 00:46:06,680
+It's very clear that you can you can
+
+732
+00:46:06,859 --> 00:46:09,420
+Have something that's campaign and shortened it to CAM.
+
+733
+00:46:09,420 --> 00:46:11,260
+I'm gonna stop recording now.
+
+734
+00:46:11,260 --> 00:46:13,260
+No, hang on, no, you can't.
+
+735
+00:46:13,260 --> 00:46:14,060
+You you can't.
+
+736
+00:46:14,060 --> 00:46:15,820
+You literally can't stop recording.
+
+737
+00:46:15,820 --> 00:46:16,460
+Why?
+
+738
+00:46:16,460 --> 00:46:18,619
+And that was the Oct Thought Podcast.
+
+739
+00:46:18,619 --> 00:46:20,540
+And it's goodbye from me.
+
+740
+00:46:20,080 --> 00:46:21,600
+And it's goodbye from me.
+
+741
+00:46:21,600 --> 00:46:23,120
+Just put Alison's in later.
+
+742
+00:46:23,120 --> 00:46:24,080
+And it's goodbye from me.
+
+743
+00:46:24,160 --> 00:46:25,280
+And it's goodbye from me.
+
+744
+00:46:25,280 --> 00:46:26,720
+There you go.
+
+745
+00:46:26,720 --> 00:46:27,360
+There we go.
+
+746
+00:46:27,360 --> 00:46:28,960
+I just I didn't want you to stop recording.
+
+747
+00:46:29,120 --> 00:46:29,840
+Yeah, no, it's right.
+
+748
+00:46:29,840 --> 00:46:32,160
+I'd forgotten we hadn't done the end of the podcast now we can.
+
+749
+00:46:32,160 --> 00:46:33,200
+Yeah that
+
+750
+00:46:33,720 --> 00:46:37,160
+That that wasn't very many maybe very good 'cause I was corpsing.
+
+751
+00:46:37,160 --> 00:46:40,520
+And it's goodbye from me, I say sensibly, says it.
+
+752
+00:46:40,680 --> 00:46:42,920
+John can tip it in if he likes.
+
+753
+00:46:42,820 --> 00:46:43,540
+Right.
+
+754
+00:46:43,540 --> 00:46:44,020
+Okay.
+
+755
+00:46:44,020 --> 00:46:46,100
+Thank you very much, everyone.
+
+756
+00:46:46,100 --> 00:46:47,060
+Alright.
+
+757
+00:46:47,060 --> 00:46:47,780
+Bye.
+
+758
+00:46:47,780 --> 00:46:49,940
+Enjoy Novicon.
+
+759
+00:46:49,940 --> 00:46:50,500
+Right.
+
+760
+00:46:50,500 --> 00:46:54,420
+I will send you a voice memo and hopefully it will be listenable.
+
+761
+00:46:54,260 --> 00:46:59,860
+The theme music for this episode was Fanfare for Space by Kevin McLeod and Compatech.
+
+762
+00:46:59,860 --> 00:47:03,060
+com used under a Creative Commons Attribution 4.
+
+763
+00:47:03,060 --> 00:47:04,260
+0 license.
+
+764
+00:47:04,260 --> 00:47:06,740
+This podcast will end at the beep.
+
+765
+00:47:06,740 --> 00:47:07,860
+Beep.
+
