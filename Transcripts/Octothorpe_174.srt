@@ -1,0 +1,4152 @@
+1
+00:00:36,460 --> 00:00:41,980
+You're listening to Eating the Meal of Hugo Building for Octopus on Good Street Girl.
+
+2
+00:00:43,660 --> 00:00:46,460
+And we're wondering why we did this to ourselves.
+
+3
+00:00:46,460 --> 00:00:48,860
+I'm your host, Marshall Ryan Voresca.
+
+4
+00:00:48,860 --> 00:00:49,820
+I'm Cass Morris
+
+5
+00:00:49,800 --> 00:00:51,480
+I'm your other host, Lori Anderson.
+
+6
+00:00:51,480 --> 00:00:54,520
+I'm your other host who's not usually a host, Kevin Anderson.
+
+7
+00:00:54,520 --> 00:00:56,280
+I'm your host, John Coxson.
+
+8
+00:00:56,280 --> 00:00:58,680
+I'm your host, Jake Seller Brookens.
+
+9
+00:00:58,200 --> 00:00:58,920
+Hey buddies.
+
+10
+00:00:59,400 --> 00:01:00,040
+Hi friends.
+
+11
+00:01:00,040 --> 00:01:00,920
+What are we doing here?
+
+12
+00:01:00,920 --> 00:01:02,920
+No one's in charge, so everyone's in charge.
+
+13
+00:01:02,920 --> 00:01:03,320
+Yes.
+
+14
+00:01:03,640 --> 00:01:04,440
+Chaos reigns.
+
+15
+00:01:04,680 --> 00:01:05,640
+We are choosing chaos.
+
+16
+00:01:05,640 --> 00:01:07,720
+We're absolutely choosing chaos here.
+
+17
+00:01:07,180 --> 00:01:08,460
+Actually I'm not sure we even chose chaos.
+
+18
+00:01:08,460 --> 00:01:10,780
+I think the chaos happened to us and chaos shows us.
+
+19
+00:01:11,100 --> 00:01:12,940
+We're just yeah, we're just kinda going with it.
+
+20
+00:01:12,940 --> 00:01:16,540
+Which which is a chint 'cause usually you and I are a source of chaos.
+
+21
+00:01:18,299 --> 00:01:21,900
+The mere act of putting us on the panel may have increased the chaos density.
+
+22
+00:01:22,180 --> 00:01:22,820
+This is absolutely true.
+
+23
+00:01:22,979 --> 00:01:28,500
+What is yeah, what is the um what is the i in your podcasts is your role chaos or order?
+
+24
+00:01:28,500 --> 00:01:30,020
+I think I think I am order.
+
+25
+00:01:30,659 --> 00:01:30,979
+See
+
+26
+00:01:31,340 --> 00:01:46,060
+When we were first going, when it was r well, first it was me and Rowanna Miller and Alex Rowland and Alex left and Cass joined on and very much in the Cass Rowanna Marshall era, Rowanna was the source of order and Cass and I were the source of chaos.
+
+27
+00:01:46,500 --> 00:01:50,659
+And then Rowetta left us and Natania Barrowden joined us.
+
+28
+00:01:50,900 --> 00:01:53,299
+The lovely Natania Barron, they're in the audience.
+
+29
+00:01:53,299 --> 00:01:53,619
+And
+
+30
+00:01:53,960 --> 00:01:56,520
+Natania was also a source of chaos, which is delightful.
+
+31
+00:01:56,520 --> 00:02:05,960
+So we have no source of order other than our own sense of like, ooh, we should probably start recording the podcast now that we've chatted for a half
+
+32
+00:02:05,939 --> 00:02:13,700
+We're better behaved when we have guests and then one of us will at some point grab the steering wheel and be like, Okay, so to bring it back to world building
+
+33
+00:02:13,580 --> 00:02:15,660
+We get there eventually, most of the time.
+
+34
+00:02:15,740 --> 00:02:19,660
+It would probably be generous to say that I'm a source of order, but I do keep an eye on the clock.
+
+35
+00:02:19,660 --> 00:02:22,060
+I'm I'm definitely a source of order 'cause I'm the one that says
+
+36
+00:02:22,080 --> 00:02:23,040
+Talking to the microphone.
+
+37
+00:02:23,040 --> 00:02:24,880
+No, closer to the microphone.
+
+38
+00:02:25,360 --> 00:02:26,560
+Into the microphone.
+
+39
+00:02:26,880 --> 00:02:28,160
+Or can we do that again?
+
+40
+00:02:28,160 --> 00:02:32,000
+So And he also distributes coasters so that we don't bang our um
+
+41
+00:02:32,240 --> 00:02:33,600
+Cups on the table quite as loudly.
+
+42
+00:02:34,160 --> 00:02:38,960
+Well you you guys ha have the the the fun that you get to like just be in the same space and chat.
+
+43
+00:02:39,200 --> 00:02:40,400
+Oh yes everybody else reminds me.
+
+44
+00:02:44,960 --> 00:02:46,960
+Listen listen, Alison and I did one intervie
+
+45
+00:02:47,160 --> 00:02:53,160
+in person but we did a really short one because we wanted to go to the pub and I think uh that would be a continuing problem.
+
+46
+00:02:53,160 --> 00:02:55,400
+Would you be like, let's just go to the pub and then
+
+47
+00:02:55,380 --> 00:02:58,260
+We'd be in the pub and then there wouldn't be a podcast anymore.
+
+48
+00:02:58,260 --> 00:02:59,540
+Or it could be a pubcast.
+
+49
+00:02:59,540 --> 00:03:00,980
+You could just record in the pub.
+
+50
+00:03:02,100 --> 00:03:02,980
+Maybe, maybe
+
+51
+00:03:02,800 --> 00:03:06,640
+Yeah, I'm I'm definitely, sadly, the order-giving one.
+
+52
+00:03:06,640 --> 00:03:11,840
+Uh I I consider myself a discordian, but I find myself having to be the person that structures everything.
+
+53
+00:03:11,840 --> 00:03:12,080
+So
+
+54
+00:03:12,260 --> 00:03:17,860
+I also uh I don't know how y'all how do y'all I don't know who y'all split up your editing duties, but It's just me.
+
+55
+00:03:17,860 --> 00:03:20,180
+Yeah that Yeah don't that has
+
+56
+00:03:20,520 --> 00:03:24,040
+shifted me even more into order, knowing that I have to do it all later, you know.
+
+57
+00:03:24,440 --> 00:03:35,000
+Yeah, I I I did the idea on to the Yeah, I think I think there's sometimes when they look at me and I look a little depressed because I'm like I'm gonna have to take all this out and stitch everything back together.
+
+58
+00:03:34,680 --> 00:03:42,200
+I was gonna say, oh yeah, sorry, it is nice to record in person, but also the downside is sometimes we're like, okay, episode's done, and then everyone keeps talking for twenty minutes.
+
+59
+00:03:42,200 --> 00:03:45,160
+It's like, we should have recorded that twenty minutes.
+
+60
+00:03:44,700 --> 00:03:52,780
+Yeah, we keep thinking about doing a Hugo Girl after hours where we record our after chats because it seems like some of our best thoughts come up after we turn off the recorder.
+
+61
+00:03:52,780 --> 00:03:55,660
+But you leave the recorder on and somehow it's it's just different.
+
+62
+00:03:55,660 --> 00:03:58,380
+Once you turn the recorder off, the magic really happens
+
+63
+00:03:58,060 --> 00:04:00,540
+So the best podcast is the one that you don't hear.
+
+64
+00:04:01,019 --> 00:04:07,819
+So what you're saying is Kevin needs to pretend to turn the recorder off.
+
+65
+00:04:07,760 --> 00:04:08,640
+Boop.
+
+66
+00:04:09,920 --> 00:04:11,760
+I've got a really good beep sound apparent.
+
+67
+00:04:12,160 --> 00:04:14,320
+Yeah, yeah, like I'll lend you the beep.
+
+68
+00:04:14,800 --> 00:04:16,720
+Uh I I got MP3s.
+
+69
+00:04:17,120 --> 00:04:18,640
+Booleg MP3s
+
+70
+00:04:19,260 --> 00:04:23,900
+But though for us, I mean we do have a solid division of labor when we have to like do the important things.
+
+71
+00:04:23,900 --> 00:04:27,900
+Cass is the one who usually puts together the the talking points.
+
+72
+00:04:27,980 --> 00:04:28,700
+T the outline.
+
+73
+00:04:28,700 --> 00:04:33,740
+Yeah the outline generously gonna talk about in the episode and we usually do follow it.
+
+74
+00:04:33,460 --> 00:04:34,580
+to a large degree.
+
+75
+00:04:34,580 --> 00:04:40,500
+I do the editing and usually most of the guest relations of getting guests on the podcast.
+
+76
+00:04:40,500 --> 00:04:42,740
+Natanya handles all of our graphic stuff.
+
+77
+00:04:43,060 --> 00:04:47,460
+And I do the official upload and and that bit once you send me the pretty pretty files.
+
+78
+00:04:47,060 --> 00:04:57,460
+For everybody else, this is uh um for the folks listening at home in the future, uh for HugoGirl we have an outline but we each do a separate outline so we don't have a shared working document.
+
+79
+00:04:57,460 --> 00:05:00,020
+So do the rest of you use a shared working document?
+
+80
+00:05:00,020 --> 00:05:01,380
+Yes, yeah.
+
+81
+00:05:01,060 --> 00:05:02,500
+We used to use um Google Docs.
+
+82
+00:05:02,500 --> 00:05:05,300
+I'm shifting us towards Ellipsis because I like it better.
+
+83
+00:05:05,540 --> 00:05:10,740
+And I'm tired of having to like smash Gemini with a hammer every time I open Google Docs.
+
+84
+00:05:10,740 --> 00:05:13,540
+So it's like, here, we'll try something new.
+
+85
+00:05:12,780 --> 00:05:20,300
+Uh that's that's fascinating to me because I've been looking for ways to disinvest because I'm also getting really tired of how many submenus do I have to go into to close this thing off.
+
+86
+00:05:20,300 --> 00:05:25,020
+But yeah, we use a we use a shared doc and because I'm often interviewing academics
+
+87
+00:05:24,780 --> 00:05:27,260
+They often wind up being like twelve page things.
+
+88
+00:05:27,260 --> 00:05:31,580
+Um, which is useful for me to know sort of ahead of time that like, okay, we're gonna have to like trim this pretty well.
+
+89
+00:05:31,580 --> 00:05:34,060
+So yeah, if if we if we relied on every
+
+90
+00:05:34,139 --> 00:05:38,940
+co-host bringing their own notes, at least one of the co-hosts wouldn't bring any notes.
+
+91
+00:05:38,940 --> 00:05:40,780
+And probably two of them wouldn't.
+
+92
+00:05:40,780 --> 00:05:42,620
+And I am one of those two.
+
+93
+00:05:42,620 --> 00:05:42,940
+So
+
+94
+00:05:43,539 --> 00:05:46,099
+Yeah, that that is it has to be a shared thing.
+
+95
+00:05:46,099 --> 00:05:51,940
+We u we use Dropbox Paper, which you shouldn't use 'cause it's not very good, but it is what we use.
+
+96
+00:05:51,940 --> 00:05:53,940
+Um it used to be better, I feel like.
+
+97
+00:05:53,940 --> 00:05:54,740
+It used to have an app.
+
+98
+00:05:54,740 --> 00:05:55,699
+They got rid of the app.
+
+99
+00:05:55,699 --> 00:05:58,099
+Never a good sign when the app goes away.
+
+100
+00:05:57,660 --> 00:05:59,900
+None of us have any notes today as far as I can tell.
+
+101
+00:05:59,900 --> 00:06:01,740
+No no no no notes.
+
+102
+00:06:01,820 --> 00:06:07,900
+The rest of you probably have more of like an episode structure of like what I mean, I know you do.
+
+103
+00:06:07,900 --> 00:06:08,300
+Yes.
+
+104
+00:06:09,460 --> 00:06:15,940
+We have our we have our opening thing, which many of the times when we have a guest we have to like explain the opening thing multiple times.
+
+105
+00:06:24,539 --> 00:06:30,539
+into saying just your name, not your whole bio yet, and like it's I keep trying to make it better and somehow I'm making it worse.
+
+106
+00:06:30,539 --> 00:06:32,220
+They're even more confused.
+
+107
+00:06:32,260 --> 00:06:34,740
+Then when we have a guest we have a thing that we do at the end.
+
+108
+00:06:34,740 --> 00:06:40,500
+But one of one of our big problems is we do not have a clean way that we ever end the podcast.
+
+109
+00:06:40,500 --> 00:06:42,260
+There's there's many times we're recording and we're like
+
+110
+00:06:42,360 --> 00:06:43,000
+Is that scene?
+
+111
+00:06:43,000 --> 00:06:43,640
+Is that scene?
+
+112
+00:06:43,640 --> 00:06:44,520
+Okay, scene.
+
+113
+00:06:45,160 --> 00:06:48,760
+We've been doing ours since twenty nineteen and we still can't remember how to start it.
+
+114
+00:06:48,760 --> 00:06:51,560
+Because we each take turns being in charge and we call it DMing.
+
+115
+00:06:52,280 --> 00:06:54,200
+And and it's like we'll be like
+
+116
+00:06:54,139 --> 00:07:02,300
+Hey you and we can't remember what order we say our names in and uh sometimes Kevin Eddie is out but sometimes it's just part of the fun.
+
+117
+00:07:02,300 --> 00:07:03,580
+Sometimes it's just funny, yeah.
+
+118
+00:07:03,580 --> 00:07:04,300
+So yeah the
+
+119
+00:07:04,639 --> 00:07:12,880
+Trading off, since we only do one episode a month, that means there's a like two-month break where the person who has to introduce it hasn't introduced it, so that's fine.
+
+120
+00:07:12,879 --> 00:07:20,879
+When when we we end the podcast because but basically what happens is Liz is hangry and has just started being mean
+
+121
+00:07:20,660 --> 00:07:25,140
+And Alison is still talking and then I just go and that was the Ultra Thor Podcast.
+
+122
+00:07:25,140 --> 00:07:26,740
+And that is when the podcast ends.
+
+123
+00:07:26,740 --> 00:07:28,980
+So it's basically like when I run out of puff.
+
+124
+00:07:28,980 --> 00:07:31,620
+Uh I'm just like, it can be, it can be the end now
+
+125
+00:07:31,660 --> 00:07:32,140
+That works.
+
+126
+00:07:32,140 --> 00:07:33,260
+I don't believe that about Liz.
+
+127
+00:07:33,260 --> 00:07:36,860
+Oh Liz, oh I mean She's not here to defend herself, so I'm gonna do it for her.
+
+128
+00:07:36,860 --> 00:07:41,740
+I mean, okay, Liz right in, but uh Liz's hangar is the stuff of legends.
+
+129
+00:07:41,980 --> 00:07:44,140
+We can read Liz's luck next year
+
+130
+00:07:43,680 --> 00:07:45,120
+Will you do this next year?
+
+131
+00:07:45,680 --> 00:07:47,040
+Yes, maybe.
+
+132
+00:07:47,040 --> 00:07:48,640
+If we're all nominated again.
+
+133
+00:07:49,040 --> 00:07:50,800
+Maybe one of maybe one of us won't be.
+
+134
+00:07:50,800 --> 00:07:52,720
+We can do this in the pub.
+
+135
+00:07:52,060 --> 00:07:52,540
+Oh yeah.
+
+136
+00:07:54,460 --> 00:07:57,340
+Are uh anybody else here closet recorders?
+
+137
+00:07:57,500 --> 00:07:57,979
+Oh no.
+
+138
+00:07:57,979 --> 00:07:59,100
+Am I the only closet recorder?
+
+139
+00:07:59,259 --> 00:08:00,780
+All right, I'm the only closet recorder.
+
+140
+00:08:00,780 --> 00:08:01,100
+Wow.
+
+141
+00:08:01,100 --> 00:08:01,580
+All right.
+
+142
+00:08:01,580 --> 00:08:04,699
+So my timing is you coming out as a recorder right now.
+
+143
+00:08:04,860 --> 00:08:06,780
+I'm no, I'm not.
+
+144
+00:08:07,300 --> 00:08:08,580
+You're so brave.
+
+145
+00:08:08,580 --> 00:08:19,460
+So part of my timer is that if I don't stop the episode at a certain point, I will collapse from heat exhaustion in my tiny closet and I will hope that my wife sees like the dog scratching at the door later.
+
+146
+00:08:19,460 --> 00:08:20,340
+That's my only hope.
+
+147
+00:08:20,340 --> 00:08:21,540
+So I have to have the timer going.
+
+148
+00:08:21,540 --> 00:08:21,699
+So
+
+149
+00:08:22,220 --> 00:08:27,660
+Gives me a nice way when the when the the guest has a really great point to make and I'm just like I'm sorry my death clock is getting closer.
+
+150
+00:08:29,180 --> 00:08:30,620
+You might be running out of air in there too.
+
+151
+00:08:30,620 --> 00:08:31,580
+You know it's pretty good sound.
+
+152
+00:08:31,580 --> 00:08:32,700
+I have very dead air in there.
+
+153
+00:08:32,779 --> 00:08:33,180
+It's good.
+
+154
+00:08:33,740 --> 00:08:43,900
+So when I saw the t 'cause your your podcast is called A Male of Thorns and I always thought that was kind of a goth title and now I understand that you like record it in a closed room where you could overheat and die.
+
+155
+00:08:43,900 --> 00:08:47,100
+I'm like you are like you are doing much more
+
+156
+00:08:47,440 --> 00:08:50,400
+avant garde on the bleeding edge podcasting that we are.
+
+157
+00:08:50,400 --> 00:08:52,960
+So we just sit at our computers and like have an answer.
+
+158
+00:08:52,960 --> 00:08:55,920
+No mine is like it's like a room in Cube.
+
+159
+00:08:55,880 --> 00:08:58,920
+But you have to solve like a Gene Wolfe novel before you can get out.
+
+160
+00:09:01,560 --> 00:09:02,600
+Read the prestige.
+
+161
+00:09:02,600 --> 00:09:04,040
+Now explain it.
+
+162
+00:09:06,160 --> 00:09:07,920
+I'm your host, Jake Silla Brookens.
+
+163
+00:09:07,920 --> 00:09:08,880
+How's your year been everyone?
+
+164
+00:09:08,880 --> 00:09:10,080
+What have been what have been highlights?
+
+165
+00:09:10,080 --> 00:09:11,120
+What's been good for you this year?
+
+166
+00:09:11,120 --> 00:09:12,480
+Ida Gabrito.
+
+167
+00:09:12,480 --> 00:09:12,880
+Yeah?
+
+168
+00:09:13,580 --> 00:09:15,100
+What's good on your respective projects?
+
+169
+00:09:15,100 --> 00:09:15,900
+What have you been excited about?
+
+170
+00:09:15,900 --> 00:09:16,780
+What have you been working on?
+
+171
+00:09:16,780 --> 00:09:18,140
+Nominated for Hugo.
+
+172
+00:09:20,140 --> 00:09:21,100
+Oh what you two?
+
+173
+00:09:21,100 --> 00:09:21,900
+What a coincidence.
+
+174
+00:09:24,640 --> 00:09:27,600
+feel really good about things that you're happy to see other people listening to.
+
+175
+00:09:27,600 --> 00:09:30,400
+Oh gosh, that's a really like did we do episodes this year?
+
+176
+00:09:30,560 --> 00:09:33,440
+For a dollar, name an episode of your own podcast.
+
+177
+00:09:33,940 --> 00:09:42,980
+We've we've recently started doing a a building better series, which is sort of a couple years ago, not long after Natanya first came on, we did a sort of back to basics.
+
+178
+00:09:42,740 --> 00:09:47,060
+bit because we realized we'd been getting like really niche with a lot of our topics at that point.
+
+179
+00:09:47,060 --> 00:09:51,380
+So we did it like back to world building basics, but now we're we're getting niche but in a different way.
+
+180
+00:09:51,380 --> 00:09:53,220
+We're sort of looking more at the like
+
+181
+00:09:53,440 --> 00:10:02,640
+301, 401 level world building as opposed to 101s, really digging into okay, how do you use the stuff that you've learned in ways that are narratively interesting and good plot hooks?
+
+182
+00:10:02,640 --> 00:10:05,840
+And we're having some fun getting getting like real deep into some of those
+
+183
+00:10:05,540 --> 00:10:08,660
+topics with with just us chickens the last last couple months.
+
+184
+00:10:08,660 --> 00:10:14,660
+Okay my favorite thing that we've done this year is we watched the movie Battleship starring Rihanna.
+
+185
+00:10:14,820 --> 00:10:18,980
+Extremely underrated science fiction.
+
+186
+00:10:18,980 --> 00:10:20,100
+Somehow I liked that
+
+187
+00:10:20,540 --> 00:10:25,420
+better than uh the gods themselves and green mars.
+
+188
+00:10:25,420 --> 00:10:26,620
+Battleship is where it's at.
+
+189
+00:10:26,620 --> 00:10:27,899
+Should have had a Hugo.
+
+190
+00:10:27,899 --> 00:10:28,779
+Very nice.
+
+191
+00:10:28,779 --> 00:10:32,540
+I think my favorite was the Emergency Widows Bay episode.
+
+192
+00:10:31,900 --> 00:10:32,220
+Yeah.
+
+193
+00:10:32,220 --> 00:10:33,420
+Oh good lord, I need to go listen to that.
+
+194
+00:10:37,100 --> 00:10:37,500
+Yeah.
+
+195
+00:10:37,660 --> 00:10:39,980
+We all watched we all watched uh Widows Bay.
+
+196
+00:10:39,980 --> 00:10:46,060
+Everyone was like, Oh we need an episode about this and you know, it can be hard to schedule everyone together, but it was important.
+
+197
+00:10:45,580 --> 00:10:51,980
+So we all got together and co-host Amy did a deep dive, so is super well prepared to walk us through our discussion.
+
+198
+00:10:51,980 --> 00:10:54,140
+I think that was my favorite.
+
+199
+00:10:53,959 --> 00:10:55,720
+That was my favorite thing that you did.
+
+200
+00:10:55,720 --> 00:11:06,519
+My favorite thing that I did, to answer Casella's actual question, was we talked a lot about swimming headphones and I think we really we really delivered a lot of good value there.
+
+201
+00:11:06,519 --> 00:11:07,880
+I I need I need that in
+
+202
+00:11:08,380 --> 00:11:10,540
+Easily.
+
+203
+00:11:10,860 --> 00:11:14,540
+They are easily in the top five swimming headphones review podcasts.
+
+204
+00:11:14,540 --> 00:11:15,260
+Easily.
+
+205
+00:11:17,100 --> 00:11:26,540
+Talk about swimming headphones, not recommend any, get a question about them, talk about them, act like you're going to answer it, not answer it, and then save the answer for the post.
+
+206
+00:11:26,580 --> 00:11:26,900
+Yeah.
+
+207
+00:11:26,900 --> 00:11:27,220
+Yeah.
+
+208
+00:11:28,260 --> 00:11:29,220
+Because I am a troll.
+
+209
+00:11:29,220 --> 00:11:30,180
+I am a massive troll.
+
+210
+00:11:30,180 --> 00:11:30,980
+So that is important.
+
+211
+00:11:31,220 --> 00:11:32,260
+It's like that was diabolical.
+
+212
+00:11:32,260 --> 00:11:38,100
+I was I really did love y'all's Green Mars episode because you hated that book as much as I did.
+
+213
+00:11:40,880 --> 00:11:42,560
+That's why I do this work.
+
+214
+00:11:44,880 --> 00:11:45,519
+What'd we do this year?
+
+215
+00:11:46,320 --> 00:11:47,519
+Yeah, yeah, yep, yep, yep, yep, yep.
+
+216
+00:11:49,560 --> 00:11:50,120
+guest episode.
+
+217
+00:11:50,120 --> 00:11:51,160
+We have we've had some really fun.
+
+218
+00:11:51,160 --> 00:11:55,640
+We uh we had Pondalin, we had Chen Jacobordi and Gabriel Buba, the Gabriel Booba episode.
+
+219
+00:11:56,200 --> 00:11:57,720
+Oh we had our crossover episode with
+
+220
+00:11:57,839 --> 00:12:12,319
+Oh yeah, we had a crossover episode with the with the folks from SFF Addicts because if you have one podcast with a white guy who wrote a fantasy novel using magic mushrooms and a brunette who works in marketing and and a very smart blonde, you
+
+221
+00:12:12,839 --> 00:12:16,120
+need to work with another podcast that has the exact same trio.
+
+222
+00:12:16,600 --> 00:12:17,319
+Yeah.
+
+223
+00:12:17,319 --> 00:12:18,440
+Yeah that's fair.
+
+224
+00:12:18,440 --> 00:12:23,639
+Do you ever do you ever do the thing where you listen to other three person podcasts and you map them onto you?
+
+225
+00:12:24,040 --> 00:12:27,560
+Because I listen to podcasts and I'm like, that's Alison, that's Liz, that must be there for me.
+
+226
+00:12:28,480 --> 00:12:29,920
+I I do that all the time.
+
+227
+00:12:30,160 --> 00:12:30,639
+Who am I?
+
+228
+00:12:30,639 --> 00:12:31,279
+Who am I?
+
+229
+00:12:31,279 --> 00:12:33,040
+I know you in real life, so I don't do it with you.
+
+230
+00:12:33,120 --> 00:12:35,120
+This couldn't possibly go wrong.
+
+231
+00:12:36,000 --> 00:12:38,160
+There are definitely no wrong answers.
+
+232
+00:12:39,300 --> 00:12:43,780
+The other thing I like is on the In all the other three person podcasts, the smart people are casting Tanya.
+
+233
+00:12:43,780 --> 00:12:45,060
+That's Yeah, okay.
+
+234
+00:12:46,420 --> 00:12:53,380
+The other thing I like is that we did a deep dive into the Whispers business meeting and our listener numbers, as they always do, decreased for those two episodes.
+
+235
+00:12:54,860 --> 00:12:55,740
+That's surprising.
+
+236
+00:12:55,740 --> 00:12:57,900
+It's a perfect sleep podcast.
+
+237
+00:12:58,140 --> 00:12:59,660
+It's so soothing.
+
+238
+00:12:59,660 --> 00:13:03,420
+So you pay attention to your numbers because I've given up looking at them because it's like
+
+239
+00:13:03,540 --> 00:13:09,140
+Not seriously, it's just I do notice for the whispers ones I'm like, oh no, yeah, that's fair.
+
+240
+00:13:09,140 --> 00:13:12,580
+Ever every once in a while I'll glance them and they're like, There was a spike here.
+
+241
+00:13:12,580 --> 00:13:14,260
+What was that about?
+
+242
+00:13:14,759 --> 00:13:19,480
+I never can figure out like what the what the actual thing was that caused that spike.
+
+243
+00:13:19,480 --> 00:13:20,279
+Yeah, same.
+
+244
+00:13:20,279 --> 00:13:21,160
+Spikes and dips.
+
+245
+00:13:23,800 --> 00:13:25,800
+No, the big dip that we got that
+
+246
+00:13:26,020 --> 00:13:29,060
+I knew exactly what it was was when Cass got banned from Twitter.
+
+247
+00:13:29,380 --> 00:13:29,860
+Yes.
+
+248
+00:13:29,860 --> 00:13:32,340
+There was a noticeable decrease when Elon Musk picked up.
+
+249
+00:13:41,020 --> 00:13:48,380
+of people who listened to an episode because they saw a post of like there's a new episode and without that little reminder.
+
+250
+00:13:48,460 --> 00:13:49,740
+Well yeah I used to be really good about that.
+
+251
+00:13:49,740 --> 00:13:55,660
+I used to like well 'cause on Twitter you could actually schedule them and so I'd schedule the release day two days later.
+
+252
+00:13:55,360 --> 00:13:57,840
+Four days later and I'd have this nice little arc.
+
+253
+00:13:57,840 --> 00:14:03,200
+I've rif I'm too lazy to figure it out on Instagram and Blue Sky, you can't really
+
+254
+00:14:03,360 --> 00:14:04,880
+schedule things yet at least.
+
+255
+00:14:04,880 --> 00:14:14,800
+So there's a there's a website called Buffer where you can schedule things on Blue Sky and Mastodon, but Instagram you can't and they make it really hard unless you're like an actual business.
+
+256
+00:14:14,240 --> 00:14:19,280
+Like Instagram itself makes it really hard, like Meta, which is weird because on Facebook it's really easy.
+
+257
+00:14:23,640 --> 00:14:31,560
+Uh I spend way too much of my time 'cause I also work for you know the magazine and the meta business suite is just like a vision of hell.
+
+258
+00:14:31,560 --> 00:14:35,640
+It's uh I've never seen anything remotely like it
+
+259
+00:14:35,400 --> 00:14:39,080
+I don't know, it's it's it's tortured history.
+
+260
+00:14:39,560 --> 00:14:42,120
+Yeah, just you'd think it would be easy to schedule things, but no.
+
+261
+00:14:42,360 --> 00:14:45,080
+What's the thing you've done this year, Cassella, that you're the most proud of?
+
+262
+00:14:45,080 --> 00:14:46,600
+Oh, I you know, I've had
+
+263
+00:14:46,740 --> 00:14:54,820
+Um, so I do a mix of books that I know I have big thoughts and big feelings about um and have often read like many times.
+
+264
+00:14:54,820 --> 00:14:56,980
+But then I also um I just have like
+
+265
+00:14:57,060 --> 00:15:01,540
+list of people that I like I know I'd like to talk to eventually and sort of open it up to them what you'd like to talk to.
+
+266
+00:15:01,540 --> 00:15:08,740
+And I've just had a lot of really good books that I would have otherwise probably missed um that were put in front of me.
+
+267
+00:15:08,360 --> 00:15:15,960
+I think a lot about recency bias in science fiction fantasy coverage and how if you don't you know if you don't win an award if you're not a massive bestseller, there's all these like
+
+268
+00:15:16,060 --> 00:15:18,620
+beautiful gems of books that get kind of hard to discover again.
+
+269
+00:15:18,620 --> 00:15:27,980
+Just off the top of my head, I really liked reading um uh Tiny Deaths by Robert Sheerman, um, which won the World Fantasy Award and I want to say like 2009 or something like that.
+
+270
+00:15:27,360 --> 00:15:38,960
+But it was Ian Monspick and just a book that just knocked my socks off that I'm gonna be thinking about for a long time that really like made me rethink how comedy and death can work in fantasy.
+
+271
+00:15:38,680 --> 00:15:44,839
+Um and I just you know, I'd seen it on a list, but I I never would have read that if if my guest hadn't been like, This is the book I want to read.
+
+272
+00:15:44,839 --> 00:15:46,600
+So that's that's what I've enjoyed the most this year.
+
+273
+00:15:46,600 --> 00:15:53,560
+Aaron Powell I always find it so interesting how the recency bias will affect the most is the books that came out between two thousand and two thousand.
+
+274
+00:15:54,399 --> 00:16:08,399
+Like if you remember a few years ago Time magazine put that like hundred best fantasy novels of all time and like a third of them were like from the fifties to the eighties and then the nineties had like three and twenty two thousand to twenty ten had
+
+275
+00:16:08,920 --> 00:16:12,759
+like one and then there was like fifty from twenty ten.
+
+276
+00:16:13,079 --> 00:16:16,120
+Like, is this all time or is this just what you remember?
+
+277
+00:16:16,120 --> 00:16:19,319
+There's also like uh this is pet peeve of mine, there's the like
+
+278
+00:16:19,540 --> 00:16:28,019
+Every three years an alarm goes off at mostly I think the Guardian and someone there says, Let's write an article about how women are writing science fiction and fantasy.
+
+279
+00:16:29,060 --> 00:16:29,540
+Clockwork.
+
+280
+00:16:29,860 --> 00:16:30,820
+Completely forgetting, yeah.
+
+281
+00:16:30,820 --> 00:16:32,500
+That stretch and I think even like
+
+282
+00:16:32,740 --> 00:16:44,500
+As maybe as something like as we like the reading population is aging, that the whole like what I think of as like the the mass market mall era, there's so many brilliant writers there that just kind of getting forgotten.
+
+283
+00:16:44,060 --> 00:16:47,020
+It the you don't have that same magic of standing in the back of a B.
+
+284
+00:16:47,020 --> 00:16:54,460
+Dalton where the science fiction section you could touch A to Z without moving and and and it's all mass market paper back.
+
+285
+00:16:54,700 --> 00:16:56,380
+And we took what was there
+
+286
+00:16:57,139 --> 00:16:59,060
+You maybe couldn't read book one through three.
+
+287
+00:16:59,060 --> 00:17:02,740
+You might have to start at book four, which I call the babysitters club effect.
+
+288
+00:17:02,740 --> 00:17:03,060
+Yeah.
+
+289
+00:17:03,060 --> 00:17:08,980
+Where you can just they want you to be able to buy any book in the series and so you could pull out any babysitters club book.
+
+290
+00:17:08,980 --> 00:17:11,059
+Chapter two would explain who all the babysitters were.
+
+291
+00:17:11,500 --> 00:17:15,100
+So I love when I see that in uh for example like the Vorkosigan saga.
+
+292
+00:17:15,100 --> 00:17:17,900
+I think it kind of does that and it gives you a little backstory in each book.
+
+293
+00:17:17,900 --> 00:17:19,579
+So there are many entry points.
+
+294
+00:17:19,579 --> 00:17:23,179
+And an obvious reason for that is you couldn't go on the internet and start with book one.
+
+295
+00:17:23,179 --> 00:17:23,819
+You would go to B.
+
+296
+00:17:23,819 --> 00:17:25,500
+Dalton and you'd be like, hmm, what's this one?
+
+297
+00:17:26,260 --> 00:17:26,900
+Interesting.
+
+298
+00:17:26,900 --> 00:17:27,220
+Yeah.
+
+299
+00:17:27,220 --> 00:17:37,780
+The first book I read of the Belgariad series, everyone drink, uh was actually the second book of the second series of that.
+
+300
+00:17:38,260 --> 00:17:39,620
+Good, good, correct.
+
+301
+00:17:39,940 --> 00:17:40,740
+Because that's what I
+
+302
+00:17:41,179 --> 00:17:52,539
+I found and then I was reading it I remember then I was reading it like in public somewhere and deeply confused because it is book two of series two and a friend of mine's like, oh you're reading that isn't the best?
+
+303
+00:17:52,539 --> 00:17:53,580
+I'm like, I don't know.
+
+304
+00:17:53,580 --> 00:17:54,460
+I'm very confused.
+
+305
+00:17:54,460 --> 00:17:55,900
+He's like, well, have you read the previous
+
+306
+00:17:56,100 --> 00:17:57,059
+His books are like, no.
+
+307
+00:17:57,059 --> 00:17:58,900
+He's like, okay, step one.
+
+308
+00:18:00,419 --> 00:18:01,780
+The kids don't know how good they have it.
+
+309
+00:18:02,020 --> 00:18:02,500
+They don't.
+
+310
+00:18:02,500 --> 00:18:03,460
+They really don't.
+
+311
+00:18:03,460 --> 00:18:03,780
+So
+
+312
+00:18:03,960 --> 00:18:10,200
+To add to the chaos and for r reasons only only for myself, speaking of going to Bee Dalton, when I was a kid, I went to B.
+
+313
+00:18:10,200 --> 00:18:13,800
+Dalton and picked up this series of books based totally on the cover art.
+
+314
+00:18:13,800 --> 00:18:17,560
+It was space opera, military sci-fi kind of thing
+
+315
+00:18:17,419 --> 00:18:24,460
+with a talking dog that hated cats and this sounds like young adult, but the
+
+316
+00:18:24,940 --> 00:18:28,299
+Dog called everything he didn't like cat shit.
+
+317
+00:18:28,620 --> 00:18:31,500
+And you would think this would be easy to find on Google.
+
+318
+00:18:31,899 --> 00:18:33,179
+God, that sounds familiar.
+
+319
+00:18:34,220 --> 00:18:36,539
+And I cannot I cannot figure out what this is.
+
+320
+00:18:36,539 --> 00:18:39,500
+So if anyone knows But you touched on another thing from
+
+321
+00:18:39,940 --> 00:18:50,260
+that era is that the the the line between adult and young adult did not exist because there were so many people who treated anything fantasy or science fiction it's that's for kids.
+
+322
+00:18:50,260 --> 00:18:51,620
+So like it didn't matter
+
+323
+00:18:51,560 --> 00:18:52,600
+Yeah, my parents never check.
+
+324
+00:18:52,600 --> 00:18:54,200
+They're just like, Oh, you're in the sci-fi section.
+
+325
+00:18:58,440 --> 00:18:59,480
+Oh, a hundred percent.
+
+326
+00:19:00,680 --> 00:19:02,440
+I've cued you up for boob talk.
+
+327
+00:19:03,160 --> 00:19:05,160
+I I have a I have a counterpoint.
+
+328
+00:19:05,160 --> 00:19:10,680
+Um which if I could get any one physical book in the world, right?
+
+329
+00:19:10,680 --> 00:19:11,480
+There is one
+
+330
+00:19:11,960 --> 00:19:15,400
+Physical edition, a hardcover edition of Michael Crichton's Jurassic Park.
+
+331
+00:19:15,400 --> 00:19:17,400
+Um that belongs to Dave Noyes.
+
+332
+00:19:17,400 --> 00:19:20,360
+Dave Noyes, if you're listening, I don't know where you are.
+
+333
+00:19:20,360 --> 00:19:22,920
+This was this is When he will find you.
+
+334
+00:19:22,920 --> 00:19:25,160
+This was my my mom's friend
+
+335
+00:19:24,880 --> 00:19:26,080
+And what year did the movie come out?
+
+336
+00:19:26,080 --> 00:19:27,200
+Is it like ninety three, ninety four?
+
+337
+00:19:27,360 --> 00:19:28,080
+I want to say ninety three.
+
+338
+00:19:29,120 --> 00:19:34,640
+Uh in nineteen ninety-two, young dinosaur-obsessed reader, Jake Sella Brookens.
+
+339
+00:19:34,560 --> 00:19:38,240
+Requested that I be allowed to read Jurassic Park, which is a little older than I was allowed to.
+
+340
+00:19:38,240 --> 00:19:40,240
+Uh and my mom read it first.
+
+341
+00:19:40,240 --> 00:19:42,480
+This copy that she borrowed from Dave Noyes
+
+342
+00:19:42,080 --> 00:19:44,480
+And she whited out every curse word.
+
+343
+00:19:44,880 --> 00:19:47,600
+Everyone but only the curse word.
+
+344
+00:19:47,600 --> 00:19:50,080
+So it was really obvious what they were saying
+
+345
+00:19:49,779 --> 00:19:53,220
+Uh and somewhere this book still exists and I wish I had that physical copy.
+
+346
+00:19:53,460 --> 00:19:56,179
+The Bolderized Jurassic League rated G.
+
+347
+00:19:59,779 --> 00:20:01,139
+Because it's just like blank U, you know?
+
+348
+00:20:01,380 --> 00:20:03,299
+You were just putting cat in it for all of those.
+
+349
+00:20:03,460 --> 00:20:03,779
+Yes.
+
+350
+00:20:03,779 --> 00:20:04,659
+And just the curse word.
+
+351
+00:20:05,019 --> 00:20:09,980
+not like the parts where his intestines were getting ripped out and shoot on while he's still alive, which is very explicit.
+
+352
+00:20:10,700 --> 00:20:13,100
+Also that guy's back in the next book because he made it through the movie.
+
+353
+00:20:13,100 --> 00:20:13,500
+I love that.
+
+354
+00:20:14,860 --> 00:20:15,580
+He made it some notes.
+
+355
+00:20:15,740 --> 00:20:16,940
+Choices were made
+
+356
+00:20:16,960 --> 00:20:19,360
+That's funny, but it's also sweet that she took the time to do that.
+
+357
+00:20:19,840 --> 00:20:20,400
+I know, yeah.
+
+358
+00:20:20,400 --> 00:20:21,280
+Uh-huh, uhhuh.
+
+359
+00:20:21,280 --> 00:20:22,160
+After that she gave up.
+
+360
+00:20:22,160 --> 00:20:25,200
+She never did it again and I could read like any smut that I wanted, so it was good.
+
+361
+00:20:25,440 --> 00:20:31,440
+I uh on the subject of like you used to be able to like reach and touch the whole section, d do you remember when
+
+362
+00:20:31,760 --> 00:20:34,080
+Science fiction TV you could watch all of it.
+
+363
+00:20:34,080 --> 00:20:34,880
+Oh yeah.
+
+364
+00:20:34,880 --> 00:20:41,600
+Like I remember I used to tauren all of the science fiction TV shows and watch them.
+
+365
+00:20:41,080 --> 00:20:43,000
+And I was like, You'd die.
+
+366
+00:20:43,000 --> 00:20:44,120
+Like there's no way.
+
+367
+00:20:44,120 --> 00:20:50,360
+It's and I was I'm you know not only could you watch all of them, but you felt obliged to watch them all.
+
+368
+00:20:50,360 --> 00:20:54,840
+Like this is bad, but if I don't watch it, it'll get cancelled and then there won't be another thing.
+
+369
+00:20:54,840 --> 00:20:55,880
+It's your responsibility.
+
+370
+00:20:56,320 --> 00:20:59,040
+Did you watch Chuck with um Zachary Levoy?
+
+371
+00:20:59,360 --> 00:21:02,720
+Yeah, like that was science fiction and therefore I watched it.
+
+372
+00:21:02,720 --> 00:21:03,920
+Was it good?
+
+373
+00:21:04,640 --> 00:21:05,520
+It was fun.
+
+374
+00:21:05,520 --> 00:21:07,760
+It was definitely fun.
+
+375
+00:21:07,640 --> 00:21:09,240
+It had Adam Baldwin before we knew.
+
+376
+00:21:09,560 --> 00:21:10,360
+Oh yeah.
+
+377
+00:21:10,360 --> 00:21:14,200
+This this instinct is what led me to watch all five seasons of Earth the Final Conflict.
+
+378
+00:21:14,200 --> 00:21:15,000
+Does anybody remember?
+
+379
+00:21:17,080 --> 00:21:17,560
+Amazing.
+
+380
+00:21:22,560 --> 00:21:28,000
+like I didn't watch either of those by no enough that that I know what they're about, I I know about them.
+
+381
+00:21:28,000 --> 00:21:30,240
+And now with everything on streaming
+
+382
+00:21:30,080 --> 00:21:31,760
+There are people who are like, Oh, have you seen this show?
+
+383
+00:21:31,840 --> 00:21:33,040
+It's like I've never heard of that.
+
+384
+00:21:33,040 --> 00:21:34,720
+I have no idea who that actor is.
+
+385
+00:21:34,720 --> 00:21:37,360
+I don't subscribe to that streaming service.
+
+386
+00:21:37,360 --> 00:21:40,240
+And I it it's definitely sad that we've lost like
+
+387
+00:21:40,620 --> 00:21:43,980
+Just kind of the connection of everyone vaguely knowing all the things.
+
+388
+00:21:44,380 --> 00:21:48,060
+Media's gotten so fragmented that it's it's sort of sort of impossible.
+
+389
+00:21:48,060 --> 00:21:48,540
+And I think it's
+
+390
+00:21:48,660 --> 00:21:53,780
+It probably has done a lot to sort of harm cultural conversations because we're not all speaking the same language.
+
+391
+00:21:53,780 --> 00:21:57,620
+It's not like it once again talking about reading books out of order, seeing shows out of order, like
+
+392
+00:21:57,760 --> 00:22:01,280
+I'm gonna watch whatever episode of Xena is on TNT this weekend.
+
+393
+00:22:01,760 --> 00:22:03,919
+Is it in order from the one that I saw last week?
+
+394
+00:22:03,919 --> 00:22:05,360
+No, not even slightly, but
+
+395
+00:22:05,460 --> 00:22:08,980
+My friends are all watching it too, so at least we've all got you know, we're all equally confused.
+
+396
+00:22:08,980 --> 00:22:15,380
+But the the kids don't know about like that the the idea that you could never just start at the beginning and watch the whole thing.
+
+397
+00:22:15,860 --> 00:22:18,340
+Like nope you come in where the gods say you come in.
+
+398
+00:22:18,900 --> 00:22:20,020
+Actually I do think this is like
+
+399
+00:22:20,540 --> 00:22:24,700
+a uh a problem for us to like maybe try to fix right here at this panel.
+
+400
+00:22:25,180 --> 00:22:26,060
+Right now, in the next one.
+
+401
+00:22:26,300 --> 00:22:33,980
+No, well I'm thinking about I'm thinking about the way that for example in the um at the Hugos, right, we're like we're trying to make this record of like what do we agree is important to talk about.
+
+402
+00:22:33,980 --> 00:22:35,100
+But the fact that specifically
+
+403
+00:22:35,700 --> 00:22:37,540
+television is so balkanized, right?
+
+404
+00:22:37,540 --> 00:22:42,420
+Like I'm gonna die salty that Scavenger's reign isn't listed anywhere on the Hugo record, right?
+
+405
+00:22:42,420 --> 00:22:45,300
+Like one of the most exciting science fiction things that's ever happened.
+
+406
+00:22:45,080 --> 00:22:48,600
+But if you weren't on that one service, you didn't watch it, so you didn't nominate it.
+
+407
+00:22:48,600 --> 00:22:49,640
+That's happening all the time.
+
+408
+00:22:49,640 --> 00:22:51,560
+It's happening to things that I don't know to praise, right?
+
+409
+00:22:52,600 --> 00:22:55,480
+Same thing happened to battleships during Rihanna.
+
+410
+00:22:59,160 --> 00:23:13,880
+Uh no, also the flip side of that is with the just the pure enormous chaos is you can find these delightfully terrible gems that are just as bad as those shows from the nineties you watched all of and and still watch the them all and
+
+411
+00:23:14,080 --> 00:23:16,720
+No one like the I'm not blanking on the name of the show.
+
+412
+00:23:16,720 --> 00:23:18,480
+It is delightfully horrible.
+
+413
+00:23:18,480 --> 00:23:21,680
+Um but it's like oh it's the ark
+
+414
+00:23:21,679 --> 00:23:23,280
+Has anyone here seen the Ark?
+
+415
+00:23:23,520 --> 00:23:24,559
+Anything.
+
+416
+00:23:24,559 --> 00:23:31,440
+It is basically about like the Earth is dying, so a bunch of people were put in different spaceships to go to another world.
+
+417
+00:23:31,440 --> 00:23:33,120
+But like this ship
+
+418
+00:23:33,320 --> 00:23:37,640
+has all the s the stupidest people who think they're smart.
+
+419
+00:23:37,640 --> 00:23:40,200
+And and it's like oh no we got like one of them
+
+420
+00:23:41,040 --> 00:23:45,200
+It it pretty much is the B arc, except like it's not intentional.
+
+421
+00:23:45,200 --> 00:23:49,680
+It's just it's like the show thinks they're smart, but they're all actually idiots.
+
+422
+00:23:50,419 --> 00:23:57,220
+Like there's one part where they're like we just have to do this and then we'll spit this planet could be a great plant to live on, except it's not rotating.
+
+423
+00:23:57,220 --> 00:23:59,220
+But we figured out a way to make the planet rotate.
+
+424
+00:23:59,220 --> 00:24:00,900
+And once we do that, everything will be great.
+
+425
+00:24:00,900 --> 00:24:01,460
+And they do that.
+
+426
+00:24:01,460 --> 00:24:04,820
+And then they're like, oh, it exploded because the ocean was methane.
+
+427
+00:24:05,260 --> 00:24:14,059
+You didn't scan that the ocean was methane before you like it's amazingly bad and I love it.
+
+428
+00:24:14,059 --> 00:24:16,460
+Sounds like we need to watch the arc.
+
+429
+00:24:16,620 --> 00:24:17,100
+Yes.
+
+430
+00:24:17,179 --> 00:24:18,460
+What service can we watch that on the side?
+
+431
+00:24:18,700 --> 00:24:19,740
+It's on Peacock and they've had
+
+432
+00:24:20,260 --> 00:24:21,860
+At least two seasons, maybe three.
+
+433
+00:24:22,340 --> 00:24:24,980
+We've got to subscribe to Peacock because that's what Twin Peaks is on.
+
+434
+00:24:24,980 --> 00:24:25,380
+Oh yeah.
+
+435
+00:24:25,620 --> 00:24:26,020
+Yeah.
+
+436
+00:24:26,020 --> 00:24:28,820
+And I promise Kevin I'm gonna watch Twin Peaks.
+
+437
+00:24:28,580 --> 00:24:29,540
+'Cause I haven't seen it yet.
+
+438
+00:24:29,540 --> 00:24:32,180
+It is funny that yeah, it is on a major streaming service.
+
+439
+00:24:32,180 --> 00:24:34,900
+I thought you could be it's like it's oh it's on Frumpo TV.
+
+440
+00:24:34,900 --> 00:24:38,020
+Like I was waiting for like a YouTube blank here, but yeah.
+
+441
+00:24:38,100 --> 00:24:39,220
+It's not on any streaming service.
+
+442
+00:24:39,220 --> 00:24:41,060
+You just gotta know this guy, Mitch.
+
+443
+00:24:42,340 --> 00:24:42,980
+Which is
+
+444
+00:24:43,040 --> 00:24:44,400
+Which is what I feel Tubi is.
+
+445
+00:24:44,400 --> 00:24:47,680
+Like Tubi feels like it's just run out of some guy's garage.
+
+446
+00:24:47,680 --> 00:24:51,440
+Was it Tubi that we saw that show with the golden arm?
+
+447
+00:24:50,880 --> 00:24:52,240
+Oh no, that one's cribby.
+
+448
+00:24:52,240 --> 00:24:52,880
+Yeah.
+
+449
+00:24:53,440 --> 00:24:56,480
+Just put some syllables or call it a channel.
+
+450
+00:24:56,640 --> 00:25:05,600
+Stick your hand in the scrabble bag and whatever comes out Give Rachel Brosnahan a golden arm and have her say my golden arm two hundred times in the space of a episode.
+
+451
+00:25:05,880 --> 00:25:06,360
+Step four.
+
+452
+00:25:14,580 --> 00:25:16,900
+Like C3PO with his red arm.
+
+453
+00:25:16,900 --> 00:25:17,380
+Yes.
+
+454
+00:25:17,380 --> 00:25:19,300
+In in the same idea, basically.
+
+455
+00:25:19,300 --> 00:25:19,860
+Yeah, that's true.
+
+456
+00:25:20,180 --> 00:25:21,540
+That's how she got the golden arm.
+
+457
+00:25:21,540 --> 00:25:22,420
+She got hit.
+
+458
+00:25:23,060 --> 00:25:23,860
+Yes!
+
+459
+00:25:23,860 --> 00:25:25,700
+It's in the same canon as Star Wars.
+
+460
+00:25:27,140 --> 00:25:28,660
+No, oh no, the franchise.
+
+461
+00:25:28,660 --> 00:25:29,460
+Franchise Korea.
+
+462
+00:25:31,340 --> 00:25:35,340
+If you try hard enough, everything is in the Star Wars expanded universe.
+
+463
+00:25:35,340 --> 00:25:39,820
+Because like on the Star Wars wiki, there is an entry for dogs.
+
+464
+00:25:39,279 --> 00:25:45,840
+Cause in the uh New Hope novelization it says that Luke had a dog and therefore dogs are in Star Wars and therefore there is to be every key entry.
+
+465
+00:25:47,160 --> 00:25:50,280
+Star Wars universe and everything is in the Tommy Westfall universe.
+
+466
+00:25:50,440 --> 00:25:50,680
+Yes.
+
+467
+00:25:59,060 --> 00:25:59,300
+Yeah.
+
+468
+00:25:59,540 --> 00:26:01,620
+Lassie Star Wars Universe?
+
+469
+00:26:02,740 --> 00:26:03,620
+That's what we need.
+
+470
+00:26:03,620 --> 00:26:05,460
+We need Jedi Bud.
+
+471
+00:26:05,460 --> 00:26:10,420
+This summer Air Bud will make you believe a dog can be a Jedi.
+
+472
+00:26:12,900 --> 00:26:13,700
+Yes.
+
+473
+00:26:13,760 --> 00:26:14,960
+I'd watch it.
+
+474
+00:26:14,960 --> 00:26:16,480
+Yeah, no, that's the way we solve this.
+
+475
+00:26:16,480 --> 00:26:19,280
+We make something no one could reasonably not want to watch.
+
+476
+00:26:19,600 --> 00:26:20,480
+And that's it.
+
+477
+00:26:20,480 --> 00:26:22,799
+That's definitely a quibby show, Kevin.
+
+478
+00:26:24,020 --> 00:26:29,620
+Except with our luck it'd probably get like picked up by someone who needed to put a gritty spin on it, so it would be about Airbuds fall.
+
+479
+00:26:30,980 --> 00:26:32,660
+The dark airbuddy.
+
+480
+00:26:37,340 --> 00:26:38,380
+I was like, I would watch it.
+
+481
+00:26:38,940 --> 00:26:39,340
+Yes.
+
+482
+00:26:39,340 --> 00:26:39,820
+Yes.
+
+483
+00:26:39,820 --> 00:26:41,020
+Oh he he is a Jedi.
+
+484
+00:26:41,179 --> 00:26:41,900
+That's canon.
+
+485
+00:26:41,900 --> 00:26:42,380
+Yes.
+
+486
+00:26:43,020 --> 00:26:50,620
+The other thing I want to say on the subject of like just picking up whatever is in the bookshop, I started reading the book of Krisokon Saga with Cryoburn, which is like instalment
+
+487
+00:26:51,220 --> 00:26:53,700
+18 or something like that.
+
+488
+00:26:53,700 --> 00:26:54,500
+And it made sense.
+
+489
+00:26:54,500 --> 00:26:55,460
+I knew what was going on.
+
+490
+00:26:55,460 --> 00:26:56,900
+I went back and read the others later.
+
+491
+00:26:56,900 --> 00:27:01,860
+There are certain emotional beats that don't work quite as well if you don't know who anyone is.
+
+492
+00:27:01,860 --> 00:27:03,860
+But but yeah, no, she's very good to that.
+
+493
+00:27:03,860 --> 00:27:08,100
+Whereas now you gotta understand what's going on, you gotta do homework, and it's exhausting.
+
+494
+00:27:08,100 --> 00:27:10,419
+Understanding what's going on is terrible
+
+495
+00:27:10,260 --> 00:27:11,780
+Yeah, a hundred percent.
+
+496
+00:27:11,860 --> 00:27:14,740
+I find myself wondering what's going on every day.
+
+497
+00:27:15,299 --> 00:27:20,020
+I think it is really ri it is really strange the shift that has sort of quietly happened of
+
+498
+00:27:20,240 --> 00:27:24,000
+like the really productive mid list authors taking up less and less of the conversation.
+
+499
+00:27:24,000 --> 00:27:25,600
+And like some of them are still out there, right?
+
+500
+00:27:25,600 --> 00:27:28,480
+Like every time.
+
+501
+00:27:29,600 --> 00:27:32,000
+And you know like every time I say that I like
+
+502
+00:27:31,940 --> 00:27:36,740
+Look at my phone and like uh Premier Mohammed and Adrian Tchaikovsky have both released three novels this month.
+
+503
+00:27:36,740 --> 00:27:42,740
+You know, but like there are people being really productive, but those like long running, like the of course again, like all these like fantasy series that
+
+504
+00:27:42,820 --> 00:27:46,500
+had such I don't know, they took up such amount of space in the conversation.
+
+505
+00:27:46,500 --> 00:27:48,500
+Those feel like those are more rare now.
+
+506
+00:27:48,500 --> 00:27:51,380
+You get a trilogy but Yeah, can't Yeah.
+
+507
+00:27:51,380 --> 00:27:52,900
+That I think that's fair.
+
+508
+00:27:52,900 --> 00:27:57,380
+The only the only series in Best Series that I think is like one of those really, really big ones are like uh
+
+509
+00:27:57,660 --> 00:28:02,380
+Um the encrypted and um what's what's Sean and October Days.
+
+510
+00:28:03,580 --> 00:28:05,260
+Those two series are both really, really long.
+
+511
+00:28:05,260 --> 00:28:07,500
+But like I think you're right, like but I think
+
+512
+00:28:07,400 --> 00:28:13,400
+If only there was a fantasy author out there who wrote a bunch of intertwined series that are all set in the same city.
+
+513
+00:28:13,400 --> 00:28:17,080
+I mean they're all set in the in the Snow Globe.
+
+514
+00:28:17,320 --> 00:28:18,520
+Yes, they're all in the Snow Globe.
+
+515
+00:28:18,680 --> 00:28:20,280
+Are they all Star Wars?
+
+516
+00:28:19,760 --> 00:28:20,320
+Yes.
+
+517
+00:28:20,320 --> 00:28:21,679
+No, they're all Lord of the Rings.
+
+518
+00:28:23,200 --> 00:28:23,360
+Yeah.
+
+519
+00:28:24,080 --> 00:28:24,720
+Oh yeah.
+
+520
+00:28:24,720 --> 00:28:26,000
+No, everything out.
+
+521
+00:28:26,080 --> 00:28:32,320
+It turns out Hugo Gull have already got started because every time they ask that question they're working out which of the two universes the thing falls in.
+
+522
+00:28:33,460 --> 00:28:34,900
+Yeah, yeah, a hundred percent.
+
+523
+00:28:34,900 --> 00:28:37,220
+I I have some boob talk.
+
+524
+00:28:37,380 --> 00:28:42,340
+Marshall mentioned boob talk and then we mentioned books we read when we were kids and I remembered
+
+525
+00:28:42,460 --> 00:28:47,740
+That the best ever instance of boob talk was in the second Star Wars X-Wing novel by Michael A.
+
+526
+00:28:47,740 --> 00:28:48,460
+Stackball.
+
+527
+00:28:54,220 --> 00:28:54,940
+Yeah, probably wise.
+
+528
+00:28:55,100 --> 00:28:55,500
+Yeah, yeah, yeah.
+
+529
+00:28:55,580 --> 00:28:57,820
+I don't w I wanna get cancelled.
+
+530
+00:28:57,820 --> 00:28:58,940
+Well take it away.
+
+531
+00:28:58,940 --> 00:29:00,620
+No no no, I I think I think you should.
+
+532
+00:29:00,780 --> 00:29:04,700
+Boop talk is a segment on the on Hugo Girl
+
+533
+00:29:04,380 --> 00:29:07,580
+The Hugo Award winning podcast, Hugo Go, is there anything else?
+
+534
+00:29:07,740 --> 00:29:13,180
+Uh where we notice that it happens a lot, especially in the
+
+535
+00:29:13,060 --> 00:29:15,220
+novels written by men, but not always.
+
+536
+00:29:15,220 --> 00:29:19,860
+I don't want to say that you know men men don't have a monopoly on weird descriptions of women's bodies.
+
+537
+00:29:19,860 --> 00:29:24,660
+Um but there is oftentimes just a and by the way, here's how this character's breasts look.
+
+538
+00:29:24,660 --> 00:29:26,580
+Um so uh once you
+
+539
+00:29:26,840 --> 00:29:29,000
+start reading for that, you can't unsee it.
+
+540
+00:29:29,000 --> 00:29:41,240
+So we added a segment to our show called Boob Talk where we make a note of specifically if there is a boob description and there often is, um, but sometimes if it's not that specific, there's something particularly objectifying and weird that is like
+
+541
+00:29:41,660 --> 00:29:45,340
+Did this add anything to the story or did it just make us all uncomfortable?
+
+542
+00:29:45,340 --> 00:29:49,740
+So that's uh that's why John is interested in talking about boobs here on this panel today.
+
+543
+00:29:49,820 --> 00:29:51,020
+For for criticism.
+
+544
+00:29:51,020 --> 00:29:51,660
+Yes.
+
+545
+00:29:51,660 --> 00:29:53,340
+For legitimate academic purposes.
+
+546
+00:29:53,340 --> 00:29:54,620
+Literary critique
+
+547
+00:29:54,540 --> 00:29:57,980
+Um, but also because it's very much these books.
+
+548
+00:29:57,980 --> 00:30:01,740
+I didn't notice it because I read them when I was like eleven.
+
+549
+00:30:01,740 --> 00:30:03,260
+And you were like please tell me more about
+
+550
+00:30:03,840 --> 00:30:11,519
+Well yeah, I mean, you know, uh but reading them now like as an adult, it's like I probably didn't really
+
+551
+00:30:11,900 --> 00:30:14,060
+There's a bit scene was not needed.
+
+552
+00:30:14,060 --> 00:30:14,860
+No.
+
+553
+00:30:14,860 --> 00:30:15,500
+No.
+
+554
+00:30:15,500 --> 00:30:21,260
+And also the books are about the Galaxy's best Jedi detective, fighter pilot and lover.
+
+555
+00:30:21,140 --> 00:30:25,780
+And uh it's a bit like I think he might have been a stand in for the author, uh in actual fact.
+
+556
+00:30:25,780 --> 00:30:26,500
+Um so yeah.
+
+557
+00:30:26,820 --> 00:30:31,220
+You think that Michael Stackball is the world's most amazing fighter pilot and Jedi and detective?
+
+558
+00:30:31,220 --> 00:30:31,860
+And lover.
+
+559
+00:30:31,860 --> 00:30:32,580
+And lover.
+
+560
+00:30:33,700 --> 00:30:35,300
+I think I think he
+
+561
+00:30:35,800 --> 00:30:40,120
+might enjoy the idea that that was true.
+
+562
+00:30:40,120 --> 00:30:41,960
+When I was eleven I understood that.
+
+563
+00:30:41,960 --> 00:30:42,520
+Mm-hmm.
+
+564
+00:30:42,520 --> 00:30:46,360
+Now I'm just like, please let me get through the day without screaming into a pillow.
+
+565
+00:30:46,340 --> 00:30:47,700
+My goals have changed.
+
+566
+00:30:47,700 --> 00:30:54,179
+But it's just, yeah, it's like it's I won't read the whole thing, but I will say I will read the last sentence of a paragraph, which is
+
+567
+00:30:54,340 --> 00:31:06,179
+Thus, though she was fully clothed, anyone with enough intelligence to outwick a Kowakian monkey lizard could imagine what she looked like naked, and the idea of having to share a cabin with her doubtless seemed wonderful.
+
+568
+00:31:05,840 --> 00:31:07,120
+to plenty of men.
+
+569
+00:31:07,840 --> 00:31:09,120
+What?
+
+570
+00:31:09,600 --> 00:31:10,799
+And like, what?
+
+571
+00:31:11,120 --> 00:31:12,880
+I like that it's plenty but not all.
+
+572
+00:31:12,880 --> 00:31:14,960
+One doesn't want to paint with two grown up a bit.
+
+573
+00:31:15,280 --> 00:31:16,400
+He's not making assumptions.
+
+574
+00:31:16,480 --> 00:31:18,880
+Definitely no women or non-binary people.
+
+575
+00:31:18,440 --> 00:31:19,240
+Only men.
+
+576
+00:31:20,360 --> 00:31:24,200
+It yeah, just and I'm like Yeah Yeah.
+
+577
+00:31:25,480 --> 00:31:27,960
+I'm also glad they specified a Kowakian monkey lizard.
+
+578
+00:31:27,960 --> 00:31:31,399
+You know, because there could be other monkey lizards that are equally adept at objectifying women.
+
+579
+00:31:33,279 --> 00:31:33,760
+taxonomy.
+
+580
+00:31:33,840 --> 00:31:36,559
+Well they're renaming those American monkey lizards.
+
+581
+00:31:36,720 --> 00:31:42,880
+I had my first can of American do How was it?
+
+582
+00:31:43,060 --> 00:31:45,140
+It tasted a lot like Mountain Dew.
+
+583
+00:31:45,140 --> 00:31:47,460
+But it but it felt more patriotic.
+
+584
+00:31:58,060 --> 00:32:00,700
+Wait, I can write horny because it's the 80s now.
+
+585
+00:32:02,460 --> 00:32:06,940
+And they're gonna hate it so much and I'm gonna enjoy it.
+
+586
+00:32:07,100 --> 00:32:09,180
+Casella's making uh noises.
+
+587
+00:32:10,460 --> 00:32:11,020
+Yes, yes.
+
+588
+00:32:11,740 --> 00:32:12,780
+Oh boy.
+
+589
+00:32:14,600 --> 00:32:19,000
+We're world building for masochists and sometimes that masochism is we want it to be shared.
+
+590
+00:32:21,480 --> 00:32:23,160
+World building for sadism.
+
+591
+00:32:24,260 --> 00:32:25,380
+That's a different podcast.
+
+592
+00:32:25,380 --> 00:32:26,820
+It's later at night.
+
+593
+00:32:27,140 --> 00:32:30,580
+That's that's the that's the Patreon like the bonus episode.
+
+594
+00:32:31,059 --> 00:32:32,340
+Well building for Setis.
+
+595
+00:32:32,340 --> 00:32:33,140
+Patreon bonus.
+
+596
+00:32:33,780 --> 00:32:38,100
+I I've described Foundation as um what if there were eight hundred pages of
+
+597
+00:32:38,140 --> 00:32:39,500
+People sitting in a conference room.
+
+598
+00:32:39,500 --> 00:32:41,020
+Oh, we call them men talking in rooms.
+
+599
+00:32:41,180 --> 00:32:45,660
+But then around eight hundred, page eight hundred, someone starts soliloquizing about their weird fantasies.
+
+600
+00:32:45,660 --> 00:32:46,940
+So then it gets Yeah.
+
+601
+00:32:46,880 --> 00:32:50,000
+I mean, you know, they didn't have therapy back then.
+
+602
+00:32:50,080 --> 00:32:51,280
+There was no other outlets.
+
+603
+00:32:51,360 --> 00:32:53,360
+It wasn't invented until twenty sixteen.
+
+604
+00:32:54,640 --> 00:32:57,040
+Asuma's wife was a psychiatrist.
+
+605
+00:32:58,000 --> 00:33:00,240
+Asuma's wife was a psychiatrist.
+
+606
+00:33:00,720 --> 00:33:04,960
+Men will literally write a whole series of boring novels before going to therapy.
+
+607
+00:33:07,039 --> 00:33:09,280
+A a mule and his funny are soon parted.
+
+608
+00:33:09,280 --> 00:33:10,160
+Is that uh right?
+
+609
+00:33:10,480 --> 00:33:11,919
+Right, right.
+
+610
+00:33:11,660 --> 00:33:13,980
+I'd never heard that before in my life.
+
+611
+00:33:14,460 --> 00:33:15,580
+I mean I believe you.
+
+612
+00:33:15,580 --> 00:33:19,340
+I I think I'm probably just uncultured, but please say more.
+
+613
+00:33:19,340 --> 00:33:22,380
+Well th this is just a play on the a fool and his money are soon dying.
+
+614
+00:33:22,620 --> 00:33:24,460
+Yeah, the the the mule and the humor.
+
+615
+00:33:24,620 --> 00:33:26,460
+Ah and the joke sailed merrily over.
+
+616
+00:33:26,740 --> 00:33:27,380
+my head.
+
+617
+00:33:27,380 --> 00:33:31,140
+That happens on Octhorpe, but I can I can edit it out when it happens on Octhorpe.
+
+618
+00:33:31,220 --> 00:33:32,340
+We can edit it out here.
+
+619
+00:33:32,340 --> 00:33:33,220
+Who's editing this one?
+
+620
+00:33:33,620 --> 00:33:36,900
+Well it'll be conspicuous if you edit it out in your feed and we don't.
+
+621
+00:33:37,780 --> 00:33:38,420
+Oh my gosh.
+
+622
+00:33:39,460 --> 00:33:41,140
+We're looking at the we're looking at the
+
+623
+00:33:41,660 --> 00:33:42,700
+Here is the question, Links.
+
+624
+00:33:42,940 --> 00:33:44,460
+What's the stuff y'all edit out?
+
+625
+00:33:50,700 --> 00:33:52,220
+Kevin, what are you editing out?
+
+626
+00:33:53,100 --> 00:33:55,900
+Um I mean a lot of it is uh mouth sounds
+
+627
+00:33:55,880 --> 00:33:58,760
+I I don't edit out all of the ums and the spaces.
+
+628
+00:33:58,760 --> 00:34:07,400
+I try to get it so that it doesn't go on too long but still sounds kind of informal and conversational 'cause I think that's part of what people like about it.
+
+629
+00:34:07,400 --> 00:34:10,760
+Like it just sounds like some friends talking, so I try to keep that in there.
+
+630
+00:34:11,440 --> 00:34:20,640
+Um and I mean sometimes they're just like tangents that happen as because it is you know it's just a conversation and sometimes it's just like not related to the episode and so I take that out.
+
+631
+00:34:20,640 --> 00:34:21,679
+Excuse you.
+
+632
+00:34:21,679 --> 00:34:24,000
+Everything we say is funny and fun.
+
+633
+00:34:29,300 --> 00:34:31,540
+Yeah, or just inappropriate in the wrong ways.
+
+634
+00:34:31,540 --> 00:34:35,540
+I have occasionally texted Marshall a couple days after recording to be like, hey
+
+635
+00:34:35,380 --> 00:34:36,420
+You remember when I said this?
+
+636
+00:34:36,420 --> 00:34:37,380
+That might have been over the line.
+
+637
+00:34:37,380 --> 00:34:38,900
+Can you maybe edit that bit out?
+
+638
+00:34:38,900 --> 00:34:39,540
+Get it.
+
+639
+00:34:39,540 --> 00:34:42,980
+Usually when it's about like somebody I actually know in real life or my job or something.
+
+640
+00:34:42,980 --> 00:34:47,060
+It's like I may have gone slightly too far or been too specific.
+
+641
+00:34:47,940 --> 00:34:49,140
+Please get rid of it
+
+642
+00:34:48,859 --> 00:34:58,700
+Liz Liz will not let us keep things in about her like professional or she used does sometimes, but very often if we talk about something like that, she's like actually like let's get rid of that.
+
+643
+00:34:58,700 --> 00:35:00,380
+Um and what we'll all what will all
+
+644
+00:35:00,640 --> 00:35:06,400
+often happen is I will get distracted and say something that's not for podcast and then Alison will start talking about it as if she thinks it's going in the podcast.
+
+645
+00:35:06,400 --> 00:35:09,599
+And me and this have to be like Alison this definitely isn't going in the podcast.
+
+646
+00:35:09,599 --> 00:35:13,440
+Like you don't need to like start telling the listeners the context 'cause it's all gonna get cut.
+
+647
+00:35:15,559 --> 00:35:21,160
+A sentence that is meandering nonsense and I will then remix that sentence into something cohesive.
+
+648
+00:35:23,640 --> 00:35:30,119
+I think false starts are very common where you start a sentence and you get halfway through and you're like Michael Scott and you're like, Well, where was I going with that?
+
+649
+00:35:30,480 --> 00:35:35,359
+Let me just start over and and he will um get rid of that so that we sound a little more coherent than we are.
+
+650
+00:35:35,359 --> 00:35:35,920
+Thank you.
+
+651
+00:35:35,920 --> 00:35:38,079
+Uh I start so many sentences with well and
+
+652
+00:35:38,340 --> 00:35:39,380
+And like, you know, that's the thing.
+
+653
+00:35:39,540 --> 00:35:39,860
+Oh yeah.
+
+654
+00:35:41,060 --> 00:35:48,900
+I tell all my guests at the beginning um that we do edit and so if we have like parts that we want to go back and we often do try to get into like fairly
+
+655
+00:35:49,160 --> 00:35:50,040
+Thorny topics.
+
+656
+00:35:50,040 --> 00:35:54,040
+You know, we talk about um uh sexual and racial politics and older science fiction a lot.
+
+657
+00:35:54,040 --> 00:35:59,160
+And these are really areas where it's easy to kinda like go a little too far, kinda step outside of your lane a little bit.
+
+658
+00:35:59,160 --> 00:36:03,080
+So it's pretty frequent that we'll be talking about something for a minute or two and then
+
+659
+00:36:03,260 --> 00:36:06,380
+you know, the guests say, you know what, I think we're actually going down the wrong train with this.
+
+660
+00:36:06,380 --> 00:36:07,980
+Let's kinda like back it up, start over.
+
+661
+00:36:07,980 --> 00:36:12,540
+So we have a lot of little like didn't quite phrase that right that we'll go in as kind of restart the conversation.
+
+662
+00:36:12,540 --> 00:36:12,860
+So
+
+663
+00:36:12,800 --> 00:36:14,800
+It's kinda like rehearsing as we go a tiny little bit.
+
+664
+00:36:15,120 --> 00:36:20,480
+I mean we I think we do that as well and especially when you have a rapport and you're friends and so in your
+
+665
+00:36:20,740 --> 00:36:27,220
+ordinary friendship you talk about anything and everything and then maybe later you realize like maybe that that's uh that's just an us conversation.
+
+666
+00:36:28,100 --> 00:36:29,300
+I have no idea what that would be like.
+
+667
+00:36:29,940 --> 00:36:31,940
+That's not a microphone conversation.
+
+668
+00:36:32,180 --> 00:36:33,620
+No I mean I still have
+
+669
+00:36:33,559 --> 00:36:36,599
+I I have all of the audio that we've recorded.
+
+670
+00:36:36,599 --> 00:36:37,799
+I haven't thrown any of it away.
+
+671
+00:36:38,119 --> 00:36:39,160
+Yeah, if you need it.
+
+672
+00:36:39,160 --> 00:36:41,400
+For for blackmail, yeah, just in case.
+
+673
+00:36:41,400 --> 00:36:42,680
+Just in case.
+
+674
+00:36:42,340 --> 00:36:43,860
+It's necessary.
+
+675
+00:36:44,020 --> 00:36:50,900
+But like it does mean that like when I die and like fan historians go through my hard drive, they'll be like, They said what?
+
+676
+00:36:50,900 --> 00:36:51,940
+Uh so that'll be good.
+
+677
+00:36:52,020 --> 00:36:52,660
+That'll be fun.
+
+678
+00:36:52,820 --> 00:36:57,060
+See, I get rid of stuff so fast because my computer is just always on the edge.
+
+679
+00:37:02,300 --> 00:37:04,300
+Um Kevin, where are the edits?
+
+680
+00:37:04,300 --> 00:37:08,540
+Are you keeping them or not anymore?
+
+681
+00:37:08,620 --> 00:37:11,260
+Laurie would like the answer to be no, I'm not keeping them.
+
+682
+00:37:12,500 --> 00:37:21,060
+a two terabyte hard dri uh no I guess not hard drive uh solid state external drive right before AI made everything incredibly expensive so I lucked out on that.
+
+683
+00:37:21,060 --> 00:37:21,620
+So it's all
+
+684
+00:37:21,960 --> 00:37:23,160
+All on a drive.
+
+685
+00:37:23,160 --> 00:37:23,720
+Great.
+
+686
+00:37:23,720 --> 00:37:24,040
+Somewhere.
+
+687
+00:37:24,360 --> 00:37:29,160
+And it's a and it's a portable drive so that if I have a say with you I can locate it and take it.
+
+688
+00:37:29,800 --> 00:37:31,960
+For if it's necessary.
+
+689
+00:37:32,440 --> 00:37:36,760
+Now we we also we did once edit out a giant argument we had.
+
+690
+00:37:37,360 --> 00:37:39,760
+about the January the sixth event.
+
+691
+00:37:39,760 --> 00:37:43,360
+Like a giant I basically started crying and had to leave the room.
+
+692
+00:37:43,360 --> 00:37:51,760
+Uh but it's all right because we were mid-sentence when the argument started and then when we started coming back at the audio uh off the argument we started talking about what we had already been talking about
+
+693
+00:37:52,280 --> 00:38:04,680
+So I basically just was able to like splice it so you can't actually tell that we i the sentence starts and then there's an argument and then the sentence finishes and I'm just like argument gone and I can't remember which episode it was but pure art no one noticed it.
+
+694
+00:38:04,680 --> 00:38:06,360
+Yeah, I mean it felt it felt like magic.
+
+695
+00:38:06,360 --> 00:38:06,520
+Like
+
+696
+00:38:06,800 --> 00:38:09,040
+I was like, that was the first time I was like, I'm not bad at this.
+
+697
+00:38:09,040 --> 00:38:15,760
+I do love it when I like clip something together that like was like three different senses and like and it's it's perfect.
+
+698
+00:38:15,760 --> 00:38:17,680
+And it's like no one would know.
+
+699
+00:38:17,680 --> 00:38:19,920
+I am I am a wizard.
+
+700
+00:38:20,840 --> 00:38:26,440
+How do you I edit so I edit on my iPad with an Apple pencil, so also it feels like a magic wand.
+
+701
+00:38:26,440 --> 00:38:27,320
+So that helps.
+
+702
+00:38:27,320 --> 00:38:30,520
+I guess pretend I'm like a podcast wizard.
+
+703
+00:38:29,800 --> 00:38:35,480
+And I also I get to edit sitting in bed with a cat on my lap, and that is a top-tier editing experience.
+
+704
+00:38:35,480 --> 00:38:36,440
+Highly recommend.
+
+705
+00:38:36,440 --> 00:38:37,160
+Or dog.
+
+706
+00:38:37,160 --> 00:38:39,800
+Other an i basically any small fuzzy mammal.
+
+707
+00:38:39,800 --> 00:38:41,000
+It sounds like we need a cat.
+
+708
+00:38:41,000 --> 00:38:44,680
+Dogs can turn to the dark side, as shown in the recent gritty reboot.
+
+709
+00:38:45,940 --> 00:38:47,780
+So you gotta be careful about that.
+
+710
+00:38:48,980 --> 00:38:51,300
+Does anyone have a format point we haven't looked at?
+
+711
+00:38:51,460 --> 00:38:54,260
+Ooh format point comments if there are any questions.
+
+712
+00:38:56,580 --> 00:38:57,940
+Do you have live letters of comment?
+
+713
+00:38:58,180 --> 00:38:59,140
+Some when we do the
+
+714
+00:38:59,740 --> 00:39:00,700
+Live shows sometimes.
+
+715
+00:39:01,420 --> 00:39:02,540
+Does anyone have a pick?
+
+716
+00:39:02,540 --> 00:39:05,740
+What have you read recently that you've enjoyed or watched?
+
+717
+00:39:05,740 --> 00:39:08,220
+Oh, I just um I literally just finished a couple days.
+
+718
+00:39:08,220 --> 00:39:08,620
+Well
+
+719
+00:39:08,480 --> 00:39:14,799
+Literally two days ago I finished um Shannon Chakraborty's Tapestry of Fate, the second in the Amina series, which was excellent.
+
+720
+00:39:16,319 --> 00:39:21,440
+And just before that I finished Freya Marsk's Bodies of Magic, which comes out next month, and it is superb
+
+721
+00:39:21,720 --> 00:39:29,880
+So I'm on a very good reading kick right now, which then kind of makes me nervous to open something new, to be like, wait, what if this isn't what if this isn't brings me off my high?
+
+722
+00:39:29,880 --> 00:39:30,279
+Yeah.
+
+723
+00:39:30,279 --> 00:39:31,880
+What if this harsh is my buzz?
+
+724
+00:39:31,880 --> 00:39:32,200
+But
+
+725
+00:39:32,540 --> 00:39:34,380
+Now, so far it's been good.
+
+726
+00:39:34,380 --> 00:39:39,580
+Uh best thing I've read this year, and not counting her unpublished novel.
+
+727
+00:39:39,580 --> 00:39:39,900
+Um
+
+728
+00:39:40,140 --> 00:39:43,339
+Which is amazing and that some publisher should pick it up.
+
+729
+00:39:43,339 --> 00:39:45,819
+Was Fondalee's last contract to Vizico.
+
+730
+00:39:45,980 --> 00:39:48,299
+Oh that's you you need to read that.
+
+731
+00:39:48,299 --> 00:39:49,579
+It's so good.
+
+732
+00:39:49,640 --> 00:39:55,480
+Um I recently read okay I'm gonna give my uh my intellectual answer and then my pool book answer.
+
+733
+00:39:55,480 --> 00:39:55,880
+Good.
+
+734
+00:39:55,960 --> 00:39:59,319
+Uh so I read The Buffalo Hunter Hunter by Stephen Graham Jones.
+
+735
+00:39:59,319 --> 00:40:00,920
+I thought it was fantastic.
+
+736
+00:40:00,920 --> 00:40:04,119
+Um I kept thinking it would make a really good movie, although I don't know how they can
+
+737
+00:40:04,559 --> 00:40:07,680
+could ever have like that much fake blood to make that into a movie.
+
+738
+00:40:07,920 --> 00:40:10,240
+But it is really good, highly recommended.
+
+739
+00:40:10,640 --> 00:40:13,839
+And then I also just finished the controversial
+
+740
+00:40:14,160 --> 00:40:19,920
+Bestseller Yesteryear by Carol Clarenberg, which Marshall and I have talked about in Vogel Discord.
+
+741
+00:40:19,920 --> 00:40:24,160
+And I'm not sure I'm prepared to say that it is like a good what what does good mean?
+
+742
+00:40:24,160 --> 00:40:24,640
+I don't know.
+
+743
+00:40:24,640 --> 00:40:26,400
+I c I couldn't put it down.
+
+744
+00:40:26,400 --> 00:40:28,000
+I think it has a lot of
+
+745
+00:40:28,240 --> 00:40:31,920
+opportunity areas, as they say in the corporate world.
+
+746
+00:40:31,920 --> 00:40:36,720
+Um but it's got a good mystery at the core of it and so I was very interested to find out.
+
+747
+00:40:36,960 --> 00:40:41,760
+I loved what it was doing which was not what it was advertising it was doing
+
+748
+00:40:41,660 --> 00:40:45,500
+Marshall described it to me as he was reading it and I was like, This sounds like a horror novel.
+
+749
+00:40:45,500 --> 00:40:45,820
+What?
+
+750
+00:40:48,300 --> 00:40:50,380
+This is the this is the Tradwife Goes Back in Time?
+
+751
+00:40:50,620 --> 00:40:52,140
+Yes, yes, the Tradwife
+
+752
+00:40:52,340 --> 00:40:59,380
+influencer, so she makes money off of her fake trad wife lifesty lifestyle, uh wakes up in eighteen fifty five and uh
+
+753
+00:40:59,760 --> 00:41:03,440
+Churning butter it turns out and not having heat and air conditioning is not so nice.
+
+754
+00:41:03,440 --> 00:41:04,640
+Or just needing bread.
+
+755
+00:41:04,640 --> 00:41:05,520
+Or yeah, yeah.
+
+756
+00:41:05,520 --> 00:41:06,960
+For some reason she can't make bread.
+
+757
+00:41:06,960 --> 00:41:07,200
+Yeah.
+
+758
+00:41:07,840 --> 00:41:08,960
+He's no longer good at making
+
+759
+00:41:09,539 --> 00:41:10,260
+The bread suck.
+
+760
+00:41:12,020 --> 00:41:13,460
+Well, she doesn't have her kitchen scale.
+
+761
+00:41:13,619 --> 00:41:14,099
+Yeah.
+
+762
+00:41:15,940 --> 00:41:20,420
+Anyway, that's a fun one if you want something to read on the plane or on at the pool beach.
+
+763
+00:41:20,740 --> 00:41:23,700
+Uh I've not read much genre stuff lately, but I just finished
+
+764
+00:41:24,220 --> 00:41:33,099
+uh Pale Fire by Nabokov, which sounds, if you hear it described, sounds like pretentious and heavy, but it is hilarious and
+
+765
+00:41:33,740 --> 00:41:36,940
+Easy read, and it is in the Panin universe.
+
+766
+00:41:37,180 --> 00:41:41,180
+Also another Nabokov book, so I'd recommend reading Panin and Palefire.
+
+767
+00:41:41,180 --> 00:41:41,900
+And uh
+
+768
+00:41:42,440 --> 00:41:53,400
+Also a book about the Smiths called The Songs That Saved Your Lives, which goes into very detailed explanations of the recording of every album song where the lyrics came from, which again sounds
+
+769
+00:41:53,380 --> 00:41:58,260
+Like a slog, but it is a very easy read and if you're a Smiths fan, it is awesome to see where all that came from.
+
+770
+00:41:58,260 --> 00:41:59,540
+So Very cool.
+
+771
+00:41:59,540 --> 00:42:03,620
+I'm just gonna second the recommendation for Palefire too, because Palefire is just so it's so funny.
+
+772
+00:42:03,620 --> 00:42:05,460
+Uh it's like illegally funny
+
+773
+00:42:05,420 --> 00:42:07,900
+Is it in the Star Wars universe?
+
+774
+00:42:08,060 --> 00:42:18,940
+What's what's uh so what's fun too is if people read um what is it called, uh Metallic Realms, which is Lincoln Mitchell's book from last year, which is sort of like a pale fire riff but like with bad science fiction.
+
+775
+00:42:18,940 --> 00:42:19,260
+Um
+
+776
+00:42:19,480 --> 00:42:19,720
+Yeah.
+
+777
+00:42:19,880 --> 00:42:20,440
+Interesting.
+
+778
+00:42:20,440 --> 00:42:20,760
+Yeah.
+
+779
+00:42:20,760 --> 00:42:23,960
+I recommend checking it out, but definitely read Bellfire first, because it's so funny.
+
+780
+00:42:23,960 --> 00:42:30,119
+I'm gonna pick I'm gonna pick a book called The Waiter by Quan An Tan, uh which was submitted for the Clark Award, but it it didn't get shortlisted.
+
+781
+00:42:30,119 --> 00:42:32,039
+But it's a choose your own adventure
+
+782
+00:42:32,040 --> 00:42:36,680
+about someone who is a waiter and in this context a waiter is someone who is paid to wait.
+
+783
+00:42:36,680 --> 00:42:43,080
+So there is a gig economy where you queue up for things on the behalf of rich people and you basically choose which
+
+784
+00:42:43,440 --> 00:42:48,400
+gigs to take and then you go through the book based on which gigs you take.
+
+785
+00:42:48,400 --> 00:42:54,240
+Uh and it's truly it's a really nice way of showing the dystopia because it's like whichever way you pick
+
+786
+00:42:54,160 --> 00:42:56,000
+It's not gonna work well.
+
+787
+00:42:56,000 --> 00:42:56,800
+Yay!
+
+788
+00:42:56,800 --> 00:43:02,880
+And I'm like, ooh, late stage capitalism gamified in a way that shows how horrible late stage capitalism is.
+
+789
+00:43:02,880 --> 00:43:04,240
+Two thumbs up.
+
+790
+00:43:03,940 --> 00:43:07,780
+So why do you recommend Can we walk down the street to Disneyland and see that in action through?
+
+791
+00:43:07,780 --> 00:43:09,700
+I I might I think maybe we can.
+
+792
+00:43:09,700 --> 00:43:15,700
+Oh I I was talking to some I bought a book mile from someone and she was like, Oh yeah, we went to downtown Disney yesterday night to have food and I was like
+
+793
+00:43:15,640 --> 00:43:16,920
+Curse you.
+
+794
+00:43:17,240 --> 00:43:21,240
+So we we did not get to have drinks because downtown Disney was busy.
+
+795
+00:43:21,240 --> 00:43:24,359
+We also went to have food and drinks, but but we didn't get those.
+
+796
+00:43:24,359 --> 00:43:24,920
+Yeah.
+
+797
+00:43:24,920 --> 00:43:26,680
+But it was okay in the end.
+
+798
+00:43:26,080 --> 00:43:26,640
+Yeah.
+
+799
+00:43:26,640 --> 00:43:26,960
+Yeah.
+
+800
+00:43:26,960 --> 00:43:28,560
+'Cause there was a party.
+
+801
+00:43:28,560 --> 00:43:29,120
+Yes.
+
+802
+00:43:29,120 --> 00:43:31,840
+There were food and drinks, just not in downtown Disney.
+
+803
+00:43:31,840 --> 00:43:32,640
+Yes.
+
+804
+00:43:32,880 --> 00:43:37,520
+Uh my pick would be, um uh I'm actually reading it again already
+
+805
+00:43:37,340 --> 00:43:42,940
+is um Cameron Reed's What We Are Seeking, which I highly, highly, highly recommend.
+
+806
+00:43:42,940 --> 00:43:47,180
+I will be shocked if it is not on all the awards lists next year.
+
+807
+00:43:46,980 --> 00:43:56,500
+Um science fiction novel that um is about a uh you know people have spread out gone to different planets and the planets are sort of not terribly in touch anymore.
+
+808
+00:43:56,059 --> 00:44:04,859
+And it's about this um uh doctor from one planet who winds up having to go to this other planet where there's maybe intelligent aliens, they're not sure.
+
+809
+00:44:04,840 --> 00:44:07,800
+Um, but it is it's really beautifully written.
+
+810
+00:44:07,800 --> 00:44:12,840
+It's very much um it's very much feels like it's speaking back to a certain era of like
+
+811
+00:44:13,180 --> 00:44:14,619
+80s-90s science fiction.
+
+812
+00:44:14,619 --> 00:44:16,300
+There's a lot of Speaker for the Dead.
+
+813
+00:44:16,300 --> 00:44:18,380
+There's a lot of um there's a lot of boujold in it.
+
+814
+00:44:18,380 --> 00:44:20,140
+There's a lot of cherry in it, I think
+
+815
+00:44:20,359 --> 00:44:29,880
+Um it's thinking through a lot of um gender issues in a way that felt not like fireworks in your face, but really thoughtful and interesting.
+
+816
+00:44:29,880 --> 00:44:33,960
+There's a lot of there's a lot of chopping and cooking food
+
+817
+00:44:34,059 --> 00:44:43,819
+There's a lot of thinking about who does the work that you need to stay alive, who gets saddled with it, who gets credit for it, how does that play into larger patterns?
+
+818
+00:44:43,819 --> 00:44:45,099
+Um it's really, really lovely.
+
+819
+00:44:45,099 --> 00:44:46,619
+Yeah, I really enjoy that guy of it.
+
+820
+00:44:46,619 --> 00:44:48,619
+Have you seen Tampopo?
+
+821
+00:44:48,260 --> 00:44:49,140
+The Japanese movie.
+
+822
+00:44:49,140 --> 00:44:50,180
+Oh yes.
+
+823
+00:44:50,180 --> 00:44:50,660
+Yes.
+
+824
+00:44:50,660 --> 00:44:51,060
+Yeah.
+
+825
+00:44:51,060 --> 00:44:52,900
+Uh there's some excitement.
+
+826
+00:44:52,900 --> 00:44:58,900
+Basically that is like a a Japanese movie that is a love letter to food and food preparation and food consumption.
+
+827
+00:44:58,900 --> 00:45:00,900
+Uh and what you were saying reminded me of that.
+
+828
+00:45:00,980 --> 00:45:01,540
+Highly recommend.
+
+829
+00:45:01,860 --> 00:45:02,820
+In the context of if it's a
+
+830
+00:45:03,340 --> 00:45:06,380
+Western because she has to become like the fastest noodle slinger.
+
+831
+00:45:06,620 --> 00:45:07,180
+Okay.
+
+832
+00:45:07,180 --> 00:45:10,300
+Yes, I had I had myself it's in the Criterion collection.
+
+833
+00:45:10,300 --> 00:45:13,340
+It is a very well regarded movie, but it is also bananas.
+
+834
+00:45:13,340 --> 00:45:14,540
+Uh but it's really good.
+
+835
+00:45:14,540 --> 00:45:15,660
+I like it very much.
+
+836
+00:45:15,660 --> 00:45:16,220
+Very cool.
+
+837
+00:45:16,220 --> 00:45:16,460
+Um
+
+838
+00:45:16,660 --> 00:45:24,580
+So we have something that we do at the end of our episodes, which I think we would like to pass on to all of you right now, which is nodding ecstatically.
+
+839
+00:45:24,760 --> 00:45:33,160
+Uh we have been co-creating a world on air for the whole time the podcast has been on, and we ask all of our guests to contribute something to it.
+
+840
+00:45:32,940 --> 00:45:37,660
+And it has been large things, small things, single characters or single animals sometimes.
+
+841
+00:45:37,660 --> 00:45:42,380
+The general parameters are we are vaguely an age of sale tech level.
+
+842
+00:45:42,260 --> 00:45:49,380
+It's a really interconnected world because of the magical nude gates, which were Kate Elliott's gift to us early on.
+
+843
+00:45:49,380 --> 00:45:50,420
+Magical nude gates.
+
+844
+00:45:54,780 --> 00:46:01,579
+I was on the panel with Natania earlier in the week and she mentioned it and I was like I I need to remember to bring that up on the so I'm glad this is very good.
+
+845
+00:46:01,579 --> 00:46:02,540
+So so yes.
+
+846
+00:46:03,320 --> 00:46:08,760
+Come what would you like to toss into this world with its magical nude gates and many other exciting things?
+
+847
+00:46:10,880 --> 00:46:11,120
+Yeah.
+
+848
+00:46:11,360 --> 00:46:12,480
+Yes, go.
+
+849
+00:46:13,680 --> 00:46:15,280
+Can it be anything though?
+
+850
+00:46:15,280 --> 00:46:15,680
+Anything.
+
+851
+00:46:16,160 --> 00:46:21,600
+We've we've had religions, we've had fighting styles, we've had critters, we've all kinds of stuff.
+
+852
+00:46:21,600 --> 00:46:21,840
+Yeah.
+
+853
+00:46:22,080 --> 00:46:22,640
+Bring it.
+
+854
+00:46:22,640 --> 00:46:24,000
+Jedi puppy
+
+855
+00:46:23,780 --> 00:46:24,820
+Jedi puppy.
+
+856
+00:46:24,820 --> 00:46:25,220
+Excellent.
+
+857
+00:46:25,220 --> 00:46:25,700
+Good.
+
+858
+00:46:25,700 --> 00:46:26,099
+Excellent.
+
+859
+00:46:26,099 --> 00:46:26,900
+Good.
+
+860
+00:46:27,780 --> 00:46:30,020
+Specifically Jedi, not Sith Puppy.
+
+861
+00:46:30,020 --> 00:46:31,780
+Or is there also a Sith puppy
+
+862
+00:46:31,680 --> 00:46:32,960
+I'll leave that for someone else.
+
+863
+00:46:32,960 --> 00:46:33,280
+Awesome.
+
+864
+00:46:34,240 --> 00:46:35,359
+Kevin, you've got to pick.
+
+865
+00:46:35,359 --> 00:46:36,960
+Kevin, you've got to pick Sith Puppy.
+
+866
+00:46:36,960 --> 00:46:38,079
+There must be balance.
+
+867
+00:46:39,520 --> 00:46:40,800
+Sith puppy.
+
+868
+00:46:40,800 --> 00:46:41,440
+Yes!
+
+869
+00:46:44,000 --> 00:46:45,920
+I love it that you put it on him instead of T
+
+870
+00:46:51,400 --> 00:47:01,000
+So I w I'm not gonna pick this, but I was listening to a podcast, uh I was listening to an actual play which is also set in a kind of post apocalyptic age of sale universe and they were bringing something like
+
+871
+00:47:01,440 --> 00:47:02,240
+things that could exist.
+
+872
+00:47:02,240 --> 00:47:04,960
+So that one person just has a working computer and doesn't know why.
+
+873
+00:47:04,960 --> 00:47:08,800
+And I was like, that is that is just one person like, I can play Minesweeper.
+
+874
+00:47:08,800 --> 00:47:10,000
+What do I do with this?
+
+875
+00:47:10,720 --> 00:47:12,640
+Um I think
+
+876
+00:47:12,960 --> 00:47:17,840
+I would pick have you seen classic British children's TV show Thunderbirds?
+
+877
+00:47:18,080 --> 00:47:18,880
+Yes.
+
+878
+00:47:18,880 --> 00:47:26,240
+You know when they like stand next to the portraits and the portrait wears round and then they get dressed because they're being like put down a series of shoots?
+
+879
+00:47:26,240 --> 00:47:26,720
+Yes.
+
+880
+00:47:26,720 --> 00:47:27,760
+I want that.
+
+881
+00:47:27,920 --> 00:47:36,080
+to exist after the nude gates so that people can like pay extra to get like specifically very
+
+882
+00:47:36,540 --> 00:47:37,340
+Weirdly dressed.
+
+883
+00:47:37,580 --> 00:47:37,900
+Yes.
+
+884
+00:47:37,900 --> 00:47:41,020
+I think there's absolutely some culture on that planet that that's their answer to the gates.
+
+885
+00:47:41,900 --> 00:47:42,220
+Yeah.
+
+886
+00:47:42,220 --> 00:47:46,220
+Because we we have a lot of different cultures just have different ways of how they handle the gates.
+
+887
+00:47:46,380 --> 00:47:48,220
+Sometimes you can just free ball it on out.
+
+888
+00:47:48,220 --> 00:47:50,300
+Like out of the tropical climates, it's like, it's great.
+
+889
+00:47:50,300 --> 00:47:50,780
+Hey, welcome.
+
+890
+00:47:50,780 --> 00:47:51,180
+You're native.
+
+891
+00:47:52,580 --> 00:47:58,500
+And then other places like they'll sell you clothing or they'll give you clothing or they'll rent you clothing, depending on their cultural context.
+
+892
+00:47:58,500 --> 00:48:00,500
+But I like one where you get on the clothing shoot.
+
+893
+00:48:00,500 --> 00:48:00,820
+That's fine.
+
+894
+00:48:01,300 --> 00:48:04,260
+It sounds like with the Nude Gates boob talk might actually make sense.
+
+895
+00:48:05,880 --> 00:48:19,160
+'Cause like uh we did an anthology set in the Newgate world and the story I wrote, like, I have a guy who his job is like manning this one gate station and like because r rich pe it's like the place where rich people come to like they
+
+896
+00:48:19,359 --> 00:48:23,839
+get go through one gate and they show up and he's gotta take care of them and then they're supposed to go to the next gate.
+
+897
+00:48:23,839 --> 00:48:29,200
+And they're like, We actually need a sixth because our sixth person got sick and the last thing, so you're coming with us.
+
+898
+00:48:29,200 --> 00:48:29,920
+And he's like what?
+
+899
+00:48:29,920 --> 00:48:34,160
+I and then he ends up going on their whole adventure where they're going from place to place.
+
+900
+00:48:34,599 --> 00:48:41,480
+trying to avoid the sunset so that they're like just keep going for the longest day they can possibly have.
+
+901
+00:48:41,480 --> 00:48:49,160
+But like each place, what happens when he comes through the gate is completely like one, it's like don't it's like land on the beach.
+
+902
+00:48:48,480 --> 00:48:49,760
+And you're just nude on the beach.
+
+903
+00:48:49,760 --> 00:48:55,359
+But there's like a sign there saying, do not go the reverse direction on this gate, because that's where you just came from.
+
+904
+00:48:55,359 --> 00:48:58,000
+The gate is like hanging mid-air off of a cliff.
+
+905
+00:48:58,319 --> 00:49:01,200
+So you have to like do a a luge jump
+
+906
+00:49:01,200 --> 00:49:09,200
+But this makes me think that like if a society had a gate that was not like hugely up in the air, but like just a little bit, that the the clothing shoot would make perfect sense.
+
+907
+00:49:09,200 --> 00:49:09,440
+Like
+
+908
+00:49:09,660 --> 00:49:15,740
+You come out here onto the pla it spits you on on a platform and we've constructed now this thing to get you both down to the ground and clothed.
+
+909
+00:49:15,740 --> 00:49:16,300
+That works.
+
+910
+00:49:16,300 --> 00:49:16,940
+Totally works.
+
+911
+00:49:16,940 --> 00:49:19,260
+All right, for the sailing ships that are taking you between
+
+912
+00:49:19,340 --> 00:49:22,700
+these gates I'm going to give you zodiacal lodestones.
+
+913
+00:49:23,820 --> 00:49:28,780
+So these always point towards one particular celestial body.
+
+914
+00:49:28,280 --> 00:49:34,119
+But of course those celestial bodies are moving, so without a thorough knowledge of how the stars work, they don't point you anywhere useful.
+
+915
+00:49:34,119 --> 00:49:39,720
+Can you Um is that real I love It is now so much.
+
+916
+00:49:39,800 --> 00:49:42,119
+Can you can you just say can you just say
+
+917
+00:49:42,160 --> 00:49:45,440
+Zodiacal lodestones again in that voice, because I I enjoyed it.
+
+918
+00:49:45,440 --> 00:49:48,240
+I'm going to give you zodiacal lodestones.
+
+919
+00:49:49,040 --> 00:49:49,840
+I like you.
+
+920
+00:49:51,240 --> 00:49:52,440
+We've got a few minutes left.
+
+921
+00:49:52,440 --> 00:49:55,240
+Do we have any questions either in the room or from the Discord?
+
+922
+00:49:55,560 --> 00:49:57,240
+Or we'll just keep saying bonkers things.
+
+923
+00:49:58,440 --> 00:49:59,640
+Also I'll see if anybody in all the questions are.
+
+924
+00:50:01,500 --> 00:50:04,300
+It's like any of the kids how they all have Discords.
+
+925
+00:50:04,300 --> 00:50:07,260
+Uh we Octothorpe doesn't have a Discord.
+
+926
+00:50:07,340 --> 00:50:13,100
+We just hang out on like there is a Discord on which we all hang out, but it's not our Discord.
+
+927
+00:50:12,840 --> 00:50:14,840
+And we hang out on the uh Hugo Girl Discord as well.
+
+928
+00:50:14,920 --> 00:50:15,880
+Where's everyone hanging out?
+
+929
+00:50:16,040 --> 00:50:17,080
+Where is everyone?
+
+930
+00:50:19,320 --> 00:50:23,240
+There's a Discord called Anonymous Claire and we all hang out on that.
+
+931
+00:50:23,240 --> 00:50:24,680
+Um it's a very
+
+932
+00:50:25,320 --> 00:50:26,280
+Arcane.
+
+933
+00:50:26,280 --> 00:50:29,720
+It's a reference to an old British live journal community.
+
+934
+00:50:29,720 --> 00:50:31,000
+Named after Claire Briley.
+
+935
+00:50:31,000 --> 00:50:31,480
+Of Croydon.
+
+936
+00:50:31,560 --> 00:50:32,280
+Of Croydon.
+
+937
+00:50:32,280 --> 00:50:32,680
+Yes.
+
+938
+00:50:32,680 --> 00:50:34,680
+I'm an Octothorp listener.
+
+939
+00:50:34,359 --> 00:50:36,440
+Who is who is who is anonymous?
+
+940
+00:50:36,440 --> 00:50:46,440
+Well she d didn't want to have a account on o on live journal and used to be able to used to be able to post anonymously and it would come up with anonymous and then she would sign it Claire, so people called her anonymous Claire.
+
+941
+00:50:45,940 --> 00:50:50,980
+We we have a comment here for the Kevin John Twin Peaks Watch podcast.
+
+942
+00:50:52,500 --> 00:50:53,619
+We could do that.
+
+943
+00:50:57,900 --> 00:51:00,940
+Our friend uh Amy Sally here in the audience.
+
+944
+00:51:01,260 --> 00:51:03,099
+I'm uh Noah, really up for that.
+
+945
+00:51:03,099 --> 00:51:03,819
+We should do that.
+
+946
+00:51:03,819 --> 00:51:04,380
+We should.
+
+947
+00:51:04,380 --> 00:51:04,940
+Yes.
+
+948
+00:51:04,940 --> 00:51:05,260
+Okay
+
+949
+00:51:05,700 --> 00:51:12,099
+Uh I I am the camera angle is unfortunate for me and Cass, so Oh no.
+
+950
+00:51:12,180 --> 00:51:14,020
+Here let's all lean this way.
+
+951
+00:51:21,099 --> 00:51:24,700
+So from from our Discord we got why am I blanking on questions?
+
+952
+00:51:25,740 --> 00:51:33,099
+So glad to know you're with us um in the same Allison has posted in um Discord saying that
+
+953
+00:51:32,980 --> 00:51:42,579
+Twin Peaks used to wa she used to watch it on the television, um and they would like can they would take the phone off the hook and cancel engagements and watch it when it was on.
+
+954
+00:51:42,579 --> 00:51:45,220
+And I'm like I vaguely remember that as a thing that happened.
+
+955
+00:51:45,220 --> 00:51:47,220
+Um taking the phone off the hook
+
+956
+00:51:47,040 --> 00:51:53,680
+No, yes, that that was a thing that the old people did back in
+
+957
+00:51:54,480 --> 00:51:56,480
+Or developing like Am I the oldest person on this panel?
+
+958
+00:51:56,960 --> 00:51:57,599
+I don't know.
+
+959
+00:51:57,599 --> 00:51:59,440
+No, you're not day over thirty five.
+
+960
+00:51:59,680 --> 00:52:00,720
+Oh bless you.
+
+961
+00:52:00,720 --> 00:52:02,240
+Reverse those numbers.
+
+962
+00:52:02,880 --> 00:52:07,440
+Uh having to find someone to make the blood pack to record things that you couldn't cancel engagements for.
+
+963
+00:52:07,440 --> 00:52:07,920
+Oh yes.
+
+964
+00:52:08,079 --> 00:52:08,640
+Very important.
+
+965
+00:52:09,480 --> 00:52:18,200
+I once got on Usenet to purchase from a stranger an episode of X-Files that I missed because I couldn't record anything.
+
+966
+00:52:18,599 --> 00:52:22,760
+It's it's weird how it used to work, right?
+
+967
+00:52:22,460 --> 00:52:32,940
+And like, cause I remember people in I I I don't remember it, but like when I first got into fan it was like 2007, so it wasn't that long since people have been like taping Buffy and bringing it over
+
+968
+00:52:33,240 --> 00:52:35,880
+to conventions to distribute to British fans.
+
+969
+00:52:35,880 --> 00:52:37,240
+Oh we got a question from the audience.
+
+970
+00:52:37,480 --> 00:52:38,920
+Yeah, from the virtual audience.
+
+971
+00:52:38,920 --> 00:52:44,520
+Someone wants to know um what is something in podcasting that you're proud of?
+
+972
+00:52:45,000 --> 00:52:47,720
+What is something in podcasting that we're proud of?
+
+973
+00:52:50,960 --> 00:52:53,840
+I'm pretty proud that we've kept it going for as long as we have.
+
+974
+00:52:53,840 --> 00:52:54,400
+Oh yeah, no.
+
+975
+00:52:54,560 --> 00:52:55,840
+We started in 2019.
+
+976
+00:52:55,840 --> 00:52:57,680
+I think we've maybe only missed
+
+977
+00:52:58,140 --> 00:52:59,180
+one month maybe?
+
+978
+00:52:59,180 --> 00:53:10,859
+I mean, you know, and occasionally we've been a day or two late because of, you know, illness or other extenuating circumstances, but we've stayed consistent for uh over seven years now and so pretty proud of that
+
+979
+00:53:10,960 --> 00:53:11,760
+Yeah, same.
+
+980
+00:53:12,000 --> 00:53:14,400
+We've been going since twenty nineteen and every two weeks.
+
+981
+00:53:14,400 --> 00:53:14,960
+Every two weeks.
+
+982
+00:53:15,039 --> 00:53:16,000
+We've been we've been very good at the case.
+
+983
+00:53:16,160 --> 00:53:18,960
+We've been a few hours late once or twice when I messed up.
+
+984
+00:53:18,960 --> 00:53:20,799
+But that's been it.
+
+985
+00:53:20,799 --> 00:53:23,279
+I'm really proud of our our community.
+
+986
+00:53:22,680 --> 00:53:23,000
+Yeah.
+
+987
+00:53:23,000 --> 00:53:33,400
+The fact that we have such an active Discord server where people feel safe to come explore their own ideas about world building and to share what they're working on and and to just play and talk to each other.
+
+988
+00:53:33,260 --> 00:53:34,300
+I think it's really great.
+
+989
+00:53:34,300 --> 00:53:37,980
+And I'm sometimes more active there than others and sometimes I'm more lurk, but like they just go.
+
+990
+00:53:37,980 --> 00:53:40,300
+They don't actually need us there at this point.
+
+991
+00:53:40,300 --> 00:53:41,580
+But I'm really, really proud that
+
+992
+00:53:41,840 --> 00:53:43,600
+We've inspired that kind of community.
+
+993
+00:53:44,160 --> 00:53:45,760
+Sounds like you built a world.
+
+994
+00:53:47,200 --> 00:53:51,200
+The real world building was the friends we made along the way.
+
+995
+00:53:51,680 --> 00:53:52,640
+As was the real match.
+
+996
+00:53:54,600 --> 00:53:55,160
+Oh I think that's it.
+
+997
+00:53:56,440 --> 00:53:57,320
+That's a great answer.
+
+998
+00:53:57,320 --> 00:54:07,640
+I think I think having regular correspondence that like and with whom we actually engage and like making friends through the podcast and like and actually the fan casts
+
+999
+00:54:07,799 --> 00:54:17,319
+The uh finalists like like I see everyone on the Discords and like we chat and like it seems really friendly and nice and collegiate and I can see a world in which it doesn't feel like that.
+
+1000
+00:54:17,400 --> 00:54:19,799
+So I'm I'm really proud that we have like such a great
+
+1001
+00:54:19,780 --> 00:54:23,380
+I don't know, like a rapport generally is camaraderie.
+
+1002
+00:54:23,380 --> 00:54:24,660
+Yeah, yeah, yeah.
+
+1003
+00:54:24,660 --> 00:54:28,020
+I think I'm proudest of um I think a lot about um
+
+1004
+00:54:28,660 --> 00:54:33,780
+Criticism and reviewing and discussion and fandom as drawing connections between things.
+
+1005
+00:54:33,780 --> 00:54:43,460
+And I've had people um reach out about episodes we've put out that that something that we talked about, even if they didn't want to read the book we were talking about, that it brought something alive to them in like the kind of things they read.
+
+1006
+00:54:43,339 --> 00:54:47,260
+And I think that this kind of goes back to like where do we find these shows?
+
+1007
+00:54:47,260 --> 00:54:48,220
+Where do we find these books?
+
+1008
+00:54:48,220 --> 00:54:56,380
+There's so many silos right now, we're so balkanized that every time we make connections like this, I feel like we're like kicking a hole in the wall of the silo a little bit
+
+1009
+00:54:55,980 --> 00:55:02,700
+And and like w um so Scott Edelman um told me that he went to so he came to Eastercon 'cause we bang on about Eastercon a lot.
+
+1010
+00:55:02,700 --> 00:55:10,460
+And he went to like, It's your first Eastercon um and like a bunch like he was like three other people in the room were like, Oh yeah, no way, so I come to Easter Con 'cause of Octhorpe.
+
+1011
+00:55:10,460 --> 00:55:10,779
+So like
+
+1012
+00:55:11,140 --> 00:55:17,779
+I like that we've brought people in as well and like made it feel less arcane.
+
+1013
+00:55:17,779 --> 00:55:21,940
+Like I want it to feel like a club you can join and be welcome in.
+
+1014
+00:55:22,260 --> 00:55:23,539
+Because I think we are a club
+
+1015
+00:55:23,660 --> 00:55:25,180
+that you can join and be welcome in.
+
+1016
+00:55:25,180 --> 00:55:31,420
+But I do also know that when you go to a new group and there's like five thousand people that you don't know yet
+
+1017
+00:55:36,840 --> 00:55:43,880
+And especially science fiction and fantasy fans and writers are are are are known for their extroversion and and willingness to to just jump in and and
+
+1018
+00:55:46,160 --> 00:55:54,080
+people who have all voluntarily decided to spend their time talking publicly a lot are are the groups that tend to be we're chatty in the discords and we're
+
+1019
+00:55:54,180 --> 00:55:56,340
+We talk to each other and seek each other out and stuff.
+
+1020
+00:55:56,340 --> 00:55:56,900
+Yep.
+
+1021
+00:55:56,900 --> 00:56:02,340
+Token token extroverts in is what I often call myself as I'm the token extrovert in various communities.
+
+1022
+00:56:02,340 --> 00:56:04,740
+Yeah, every once in a while we get a comment that's like
+
+1023
+00:56:05,000 --> 00:56:09,240
+I you know, I love listening to your podcast on on my commute to work.
+
+1024
+00:56:09,240 --> 00:56:10,840
+It makes my you know day better that day.
+
+1025
+00:56:10,840 --> 00:56:14,200
+And it's only like one day once a month.
+
+1026
+00:56:13,980 --> 00:56:22,220
+So it seems like a small thing, but I still feel uh it makes me it makes me happy to Kira I made did something that, you know, made someone's day better and it like feels like maybe
+
+1027
+00:56:22,460 --> 00:56:25,660
+Making the world a better place just one little tiny bit at a time.
+
+1028
+00:56:25,980 --> 00:56:29,820
+Alright, from High Above the Code Street Motel, this has been
+
+1029
+00:56:30,160 --> 00:56:35,680
+Eating the fantastic meal of masochists Hugothorps.
+
+1030
+00:56:35,920 --> 00:56:38,240
+Don't forget about the pearls.
+
+1031
+00:56:38,240 --> 00:56:43,680
+And see.
+
+1032
+00:57:03,200 --> 00:57:11,040
+If Clorie can have a store, then you have a store when you have body of the back and you don't want to end the bully back and then
+
+1033
+00:57:14,000 --> 00:57:22,960
+The theme music for this episode was Surf Shimmy by Kevin McLeod and Through the Woods We Ran by Vin Svept, both licensed with
+
+1034
+00:57:23,340 --> 00:57:25,500
+Creative Commons Attribution 4.
+
+1035
+00:57:25,500 --> 00:57:33,820
+0 licenses, and then the Meal of Thorns theme by Giselle Gabriel Garcia and the Hugo Girl theme by Kevin.
+
+1036
+00:57:33,559 --> 00:57:34,920
+Used with permission.
+
+1037
+00:57:34,920 --> 00:57:37,640
+And C uh will this podcast end at the beep?
+
+1038
+00:57:37,640 --> 00:57:39,160
+Beep with
+
